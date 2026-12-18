@@ -214,6 +214,7 @@
       <!-- Defense -->
       <article class="card card--wide reveal" style="--d:0">
         <button class="card__hit" type="button" data-cap="def" aria-haspopup="dialog" aria-controls="capDialog" aria-label="Tìm hiểu thêm"></button>
+        <span class="card__icon" aria-hidden="true"><i class="icon icon--radar"></i></span>
         <div class="card__body">
           <p class="card__kicker" data-i18n="cap.def.k">Defense</p>
           <h3 data-i18n="cap.def.t">Đổi mới lấy nhiệm vụ làm trọng tâm</h3>
@@ -236,6 +237,7 @@
       <!-- Hypersonics -->
       <article class="card reveal" style="--d:1">
         <button class="card__hit" type="button" data-cap="hyp" aria-haspopup="dialog" aria-controls="capDialog" aria-label="Tìm hiểu thêm"></button>
+        <span class="card__icon" aria-hidden="true"><i class="icon icon--rocket"></i></span>
         <div class="card__body">
           <p class="card__kicker" data-i18n="cap.hyp.k">Hypersonics</p>
           <h3 data-i18n="cap.hyp.t">Siêu thanh</h3>
@@ -255,6 +257,7 @@
       <!-- Microelectronics -->
       <article class="card reveal" style="--d:2">
         <button class="card__hit" type="button" data-cap="micro" aria-haspopup="dialog" aria-controls="capDialog" aria-label="Tìm hiểu thêm"></button>
+        <span class="card__icon" aria-hidden="true"><i class="icon icon--processor"></i></span>
         <div class="card__body">
           <p class="card__kicker" data-i18n="cap.micro.k">Microelectronics</p>
           <h3 data-i18n="cap.micro.t">Vi điện tử</h3>
@@ -273,6 +276,7 @@
       <!-- Critical materials -->
       <article class="card card--wide reveal" style="--d:3">
         <button class="card__hit" type="button" data-cap="mat" aria-haspopup="dialog" aria-controls="capDialog" aria-label="Tìm hiểu thêm"></button>
+        <span class="card__icon" aria-hidden="true"><i class="icon icon--layers"></i></span>
         <div class="card__body">
           <p class="card__kicker" data-i18n="cap.mat.k">Critical Materials</p>
           <h3 data-i18n="cap.mat.t">Chuỗi cung ứng vật liệu chiến lược</h3>
@@ -292,6 +296,7 @@
       <!-- Digital engineering -->
       <article class="card reveal" style="--d:4">
         <button class="card__hit" type="button" data-cap="dig" aria-haspopup="dialog" aria-controls="capDialog" aria-label="Tìm hiểu thêm"></button>
+        <span class="card__icon" aria-hidden="true"><i class="icon icon--mind-map"></i></span>
         <div class="card__body">
           <p class="card__kicker" data-i18n="cap.dig.k">Digital Engineering</p>
           <h3 data-i18n="cap.dig.t">Kỹ thuật số</h3>
@@ -310,6 +315,7 @@
       <!-- Clean energy -->
       <article class="card reveal" style="--d:5">
         <button class="card__hit" type="button" data-cap="nrg" aria-haspopup="dialog" aria-controls="capDialog" aria-label="Tìm hiểu thêm"></button>
+        <span class="card__icon" aria-hidden="true"><i class="icon icon--solar-panel"></i></span>
         <div class="card__body">
           <p class="card__kicker" data-i18n="cap.nrg.k">Clean Energy</p>
           <h3 data-i18n="cap.nrg.t">Năng lượng sạch</h3>
@@ -328,6 +334,7 @@
       <!-- AR/VR -->
       <article class="card card--full card--h reveal" style="--d:6">
         <button class="card__hit" type="button" data-cap="xr" aria-haspopup="dialog" aria-controls="capDialog" aria-label="Tìm hiểu thêm"></button>
+        <span class="card__icon" aria-hidden="true"><i class="icon icon--virtual-reality"></i></span>
         <div class="card__body">
           <p class="card__kicker" data-i18n="cap.xr.k">AR · VR</p>
           <h3 data-i18n="cap.xr.t">Đào tạo nhập vai</h3>
@@ -363,7 +370,10 @@
 
           <article class="slide">
             <div class="slide__text">
-              <p class="slide__num">01</p>
+              <div class="slide__meta">
+                <span class="slide__icon" aria-hidden="true"><i class="icon icon--activity"></i></span>
+                <p class="slide__num">01</p>
+              </div>
               <h3 data-i18n="plat.s1.t">Mô phỏng</h3>
               <p data-i18n="plat.s1.d">Mô hình đa vật lý chạy song song với phần cứng thật, cập nhật theo thời gian thực thay vì chờ một lần chạy thử.</p>
             </div>
@@ -380,7 +390,10 @@
 
           <article class="slide">
             <div class="slide__text">
-              <p class="slide__num">02</p>
+              <div class="slide__meta">
+                <span class="slide__icon" aria-hidden="true"><i class="icon icon--line-chart"></i></span>
+                <p class="slide__num">02</p>
+              </div>
               <h3 data-i18n="plat.s2.t">Dự đoán</h3>
               <p data-i18n="plat.s2.d">Mô hình AI dự báo hỏng hóc, độ bền và dung sai trước khi một chi tiết được chế tạo — tiết kiệm cả tháng thử nghiệm.</p>
             </div>
@@ -398,7 +411,10 @@
 
           <article class="slide">
             <div class="slide__text">
-              <p class="slide__num">03</p>
+              <div class="slide__meta">
+                <span class="slide__icon" aria-hidden="true"><i class="icon icon--scale"></i></span>
+                <p class="slide__num">03</p>
+              </div>
               <h3 data-i18n="plat.s3.t">Ra quyết định</h3>
               <p data-i18n="plat.s3.d">Đề xuất tham số thiết kế và tự động cân bằng đánh đổi giữa khối lượng, nhiệt và chi phí — con người vẫn là người chốt.</p>
             </div>
@@ -442,7 +458,10 @@
     <div class="split">
       <article class="panel reveal">
         <div class="panel__top">
-          <span class="panel__tag" data-i18n="div.hw.tag">Hardware</span>
+          <div class="panel__head">
+            <span class="panel__tag" data-i18n="div.hw.tag">Hardware</span>
+            <span class="panel__icon" aria-hidden="true"><i class="icon icon--physics"></i></span>
+          </div>
           <h3 data-i18n="div.hw.t">Khoa học vật liệu tiên tiến</h3>
           <p data-i18n="div.hw.d">Phát triển vật liệu, chi tiết và linh kiện mới — hoặc nâng hiệu năng của những thứ đã có bằng quy trình tiên tiến.</p>
         </div>
@@ -458,7 +477,10 @@
 
       <article class="panel panel--tint reveal" style="--d:1">
         <div class="panel__top">
-          <span class="panel__tag" data-i18n="div.sw.tag">Software</span>
+          <div class="panel__head">
+            <span class="panel__tag" data-i18n="div.sw.tag">Software</span>
+            <span class="panel__icon" aria-hidden="true"><i class="icon icon--brain"></i></span>
+          </div>
           <h3 data-i18n="div.sw.t">Tăng tốc bằng AI/ML</h3>
           <p data-i18n="div.sw.d">Phần mềm không phải lớp phủ lên phần cứng. Nó là thứ khiến phần cứng học được, tự tối ưu và chạy nhanh hơn.</p>
         </div>
@@ -517,15 +539,15 @@
 
       <div class="contact__meta reveal" style="--d:3">
         <div>
-          <p class="meta__k" data-i18n="ct.loc.k">Trụ sở</p>
+          <p class="meta__k"><i class="icon icon--building" aria-hidden="true"></i><span data-i18n="ct.loc.k">Trụ sở</span></p>
           <p class="meta__v">Dayton, Ohio · USA</p>
         </div>
         <div>
-          <p class="meta__k" data-i18n="ct.web.k">Website</p>
+          <p class="meta__k"><i class="icon icon--globe" aria-hidden="true"></i><span data-i18n="ct.web.k">Website</span></p>
           <p class="meta__v"><a href="https://astertechs.com" target="_blank" rel="noopener">astertechs.com</a></p>
         </div>
         <div>
-          <p class="meta__k" data-i18n="ct.domain.k">Việt Nam</p>
+          <p class="meta__k"><i class="icon icon--marker" aria-hidden="true"></i><span data-i18n="ct.domain.k">Việt Nam</span></p>
           <p class="meta__v">astertech.vn</p>
         </div>
       </div>
@@ -603,6 +625,8 @@
       <button class="linkish" data-lang="en" type="button">English</button>
       <span aria-hidden="true">·</span>
       <a class="linkish" href="designs.html">Design samples</a>
+      <span aria-hidden="true">·</span>
+      <a class="linkish" href="https://icons8.com" target="_blank" rel="noopener">Icons by Icons8</a>
     </p>
   </div>
 </footer>

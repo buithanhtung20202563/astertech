@@ -705,6 +705,33 @@ ul { padding: 0; list-style: none; }
 .head .lede { margin-top: 20px; }
 .head--dark .h2 { color: #fff; }
 
+/* ---------- Icons (Icons8 line set, self-hosted PNG masks) ---------- */
+.icon {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  background-color: currentColor;
+  -webkit-mask: var(--icon) center / contain no-repeat;
+  mask: var(--icon) center / contain no-repeat;
+}
+.icon--radar { --icon: url("icons/radar.png"); }
+.icon--rocket { --icon: url("icons/rocket.png"); }
+.icon--processor { --icon: url("icons/processor.png"); }
+.icon--layers { --icon: url("icons/layers.png"); }
+.icon--mind-map { --icon: url("icons/mind-map.png"); }
+.icon--solar-panel { --icon: url("icons/solar-panel.png"); }
+.icon--virtual-reality { --icon: url("icons/virtual-reality.png"); }
+.icon--activity { --icon: url("icons/activity.png"); }
+.icon--line-chart { --icon: url("icons/line-chart.png"); }
+.icon--scale { --icon: url("icons/scale.png"); }
+.icon--physics { --icon: url("icons/physics.png"); }
+.icon--brain { --icon: url("icons/brain.png"); }
+.icon--building { --icon: url("icons/building.png"); }
+.icon--globe { --icon: url("icons/globe.png"); }
+.icon--marker { --icon: url("icons/marker.png"); }
+.icon--graduation-cap { --icon: url("icons/graduation-cap.png"); }
+
 /* ---------- Capabilities bento ---------- */
 .bento {
   display: grid;
@@ -762,7 +789,7 @@ ul { padding: 0; list-style: none; }
   margin-bottom: 20px;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 8px 16px -10px rgba(15, 29, 28, 0.35);
 }
-.card__icon svg { width: 23px; height: 23px; }
+.card__icon .icon { width: 23px; height: 23px; }
 .tone-teal { background: linear-gradient(140deg, #2dd4bf, #0d9488); }
 .tone-blue { background: linear-gradient(140deg, #60a5fa, #2563eb); }
 .tone-orange { background: linear-gradient(140deg, #fdba74, #ea580c); }
@@ -875,6 +902,20 @@ ul { padding: 0; list-style: none; }
   box-shadow: 0 34px 70px -34px rgba(0, 0, 0, 0.55);
   overflow: hidden;
 }
+.slide__meta { display: flex; align-items: center; gap: 11px; margin-bottom: 14px; }
+.slide__meta .slide__num { margin-bottom: 0; }
+.slide__icon {
+  display: inline-grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border-radius: 11px;
+  background: rgba(13, 148, 136, 0.08);
+  border: 1px solid rgba(13, 148, 136, 0.16);
+  color: var(--accent);
+}
+.slide__icon .icon { width: 20px; height: 20px; }
 .slide__num {
   display: inline-block;
   margin-bottom: 16px;
@@ -1009,6 +1050,20 @@ ul { padding: 0; list-style: none; }
   background: linear-gradient(180deg, #eef5ff 0%, #f9fbff 100%);
   border-color: rgba(37, 99, 235, 0.18);
 }
+.panel__head { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.panel__icon {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 13px;
+  background: #fff;
+  border: 1px solid rgba(13, 148, 136, 0.18);
+  color: var(--accent);
+  box-shadow: 0 6px 14px -10px rgba(15, 29, 28, 0.25);
+}
+.panel--sw .panel__icon { border-color: rgba(37, 99, 235, 0.18); color: var(--blue); }
 .panel__tag {
   display: inline-flex;
   align-items: center;
@@ -1129,12 +1184,16 @@ ul { padding: 0; list-style: none; }
   margin-top: 36px;
 }
 .meta__k {
+  display: flex;
+  align-items: center;
+  gap: 6px;
   font-size: 11.5px;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--ink-3);
 }
+.meta__k .icon { width: 14px; height: 14px; color: var(--accent); }
 .meta__v { margin-top: 5px; font-size: 15px; font-weight: 500; color: var(--ink); }
 .meta__v a:hover { color: var(--accent-deep); }
 
@@ -1478,7 +1537,7 @@ html.is-switching [data-i18n-ph] { opacity: 0.25; }
   .marquee { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
   .js .reveal { opacity: 1; transform: none; transition: none; }
   .btn, .card, .card .art, .card__more svg, .dot, .lang__thumb, .sheet__panel,
-  .modal__link svg, .modal__close { transition-duration: 0.01ms !important; }
+  .modal__link svg, .modal__close, .card__icon, .slide__icon, .panel__icon { transition-duration: 0.01ms !important; }
   .modal[open] .modal__panel,
   .modal::backdrop { animation: none; }
 }

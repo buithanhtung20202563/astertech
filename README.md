@@ -22,10 +22,11 @@ index.html      # Mẫu 01 — Dark Signal (mặc định, nền tối) + JSON-L
 styles.css      # @font-face, design tokens, layout, motion, modal, responsive, a11y
 main.js         # i18n, nav, scroll reveal, spotlight, carousel, dialog, form
 fonts/          # Inter variable (latin, latin-ext, vietnamese) — self-hosted
+icons/          # bộ icon Icons8 (PNG trắng 100px, dùng làm mask) cho mẫu 01
 designs.html    # Thư viện 3 mẫu thiết kế (song ngữ, ghi nhớ ngôn ngữ)
 designs/        # ảnh preview .jpg của 3 mẫu
-variants/mint/      # Mẫu 02 — Mint Light (trắng + teal, hero căn giữa, thẻ bo tròn)
-variants/editorial/ # Mẫu 03 — Field Notes (giấy ấm, cam đất, serif Fraunces, bảng năng lực đánh số)
+variants/mint/      # Mẫu 02 — Mint Light (trắng + teal, hero căn giữa, thẻ bo tròn) — có icons/ + fonts/ riêng
+variants/editorial/ # Mẫu 03 — Field Notes (giấy ấm, cam đất, serif Fraunces, bảng năng lực đánh số) — có icons/ + fonts/ riêng
 favicon.svg
 robots.txt      # cho crawler
 sitemap.xml     # sitemap 1 URL + alternate VI/EN
@@ -47,6 +48,7 @@ Mở thư viện tại `/designs.html` để xem preview và bấm vào từng m
 - Mỗi biến thể có `index.html`, `styles.css`, `main.js`, `favicon.svg` và `fonts/` riêng để có thể deploy độc lập; đường dẫn tương đối nên chạy được cả ở thư mục gốc lẫn subpath.
 - Font Fraunces trong Field Notes được tải từ Google Fonts một lần rồi **tự host** (4 file woff2: normal/italic × latin/vietnamese) — không gọi mạng ngoài khi chạy.
 - Nút `Design samples` ở footer mẫu 01 và liên kết trong `designs.html` trỏ tương đối (`./`, `variants/mint/`, `variants/editorial/`).
+- **Icon:** bộ 15 icon nét mảnh phong cách iOS của **Icons8** (radar, rocket, processor, layers, mind-map, solar-panel, virtual-reality, activity, line-chart, scale, physics, brain, building, globe, marker) dùng cho 7 thẻ năng lực, 3 slide nền tảng, 2 panel bộ phận và 3 mục liên hệ ở cả 3 mẫu. Icon được tải sẵn về từng thư mục `icons/` và tô màu bằng CSS `mask` + `currentColor` nên đổi màu theo theme/hover, không gọi mạng ngoài khi chạy. Credit `Icons by Icons8` (link tới icons8.com) đặt ở footer mỗi trang theo giấy phép free của Icons8 — nếu có tài khoản trả phí có thể bỏ link này.
 
 ## Điều chỉnh nhanh
 
@@ -125,6 +127,21 @@ Sau khi DNS cập nhật (vài phút đến 24–48 giờ), hosting tự cấp H
 - Thay form giả bằng endpoint thật (Formspree / Cloudflare Worker / API nội bộ) — xem `TODO` trong `main.js`.
 - Bật redirect `www` → apex (hoặc ngược lại) trong cài đặt domain của hosting.
 - Có thể đổi `?lang=en` thành đường dẫn `/en` riêng nếu sau này cần SEO tách ngôn ngữ.
+
+## GitHub
+
+Repo local đã khởi tạo nhánh `main` và commit sẵn; remote đã trỏ:
+`git@github.com:buithanhtung20202563/astertech-vn.git` (SSH key trên máy đã xác thực đúng tài khoản).
+
+Repo trên GitHub chưa tồn tại nên chưa push được. Cần đăng nhập GitHub CLI (hoặc tạo repo rỗng trên web) rồi chạy:
+
+```bash
+gh auth login                 # chọn GitHub.com → SSH (nếu chưa đăng nhập)
+gh repo create buithanhtung20202563/astertech-vn --public --description "AsterTech.vn — bilingual landing page + 3 design samples"
+git push -u origin main
+```
+
+Hoặc tạo repo rỗng `astertech-vn` tại github.com/new rồi chỉ cần `git push -u origin main`.
 
 ## Accessibility
 
