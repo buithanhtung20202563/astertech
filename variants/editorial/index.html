@@ -91,7 +91,7 @@
       </p>
 
       <div class="hero__cta reveal" style="--d:3">
-        <a class="btn btn--primary btn--lg" href="#contact" data-i18n="hero.cta1">Đặt lịch trao đổi</a>
+        <a class="btn btn--primary btn--lg" href="#contact"><i class="icon icon--calendar" aria-hidden="true"></i><span data-i18n="hero.cta1">Đặt lịch trao đổi</span></a>
         <a class="btn btn--outline btn--lg" href="#capabilities" data-i18n="hero.cta2">Khám phá năng lực</a>
       </div>
 
@@ -167,7 +167,7 @@
   <div class="wrap">
     <div class="index-head">
       <div class="index-head__side reveal">
-        <p class="eyebrow"><span class="eyebrow__no">01</span><span data-i18n="cap.eyebrow">Năng lực</span></p>
+        <p class="eyebrow"><span class="eyebrow__no">01</span><i class="icon icon--lightning-bolt" aria-hidden="true"></i><span data-i18n="cap.eyebrow">Năng lực</span></p>
         <p class="index-head__note">Materials / Devices /<br />Software / Systems</p>
       </div>
       <div class="index-head__main">
@@ -260,7 +260,7 @@
       <article class="card reveal" style="--d:4">
         <button class="card__hit" type="button" data-cap="dig" aria-haspopup="dialog" aria-controls="capDialog" aria-label="Tìm hiểu thêm"></button>
         <span class="card__no" aria-hidden="true">05</span>
-        <span class="card__icon" aria-hidden="true"><i class="icon icon--mind-map"></i></span>
+        <span class="card__icon" aria-hidden="true"><i class="icon icon--ai-agent"></i></span>
         <div class="card__body">
           <p class="card__kicker" data-i18n="cap.dig.k">Digital Engineering</p>
           <h3 data-i18n="cap.dig.t">Kỹ thuật số</h3>
@@ -324,7 +324,7 @@
   <div class="wrap">
     <div class="index-head index-head--dark">
       <div class="index-head__side reveal">
-        <p class="eyebrow"><span class="eyebrow__no">02</span><span data-i18n="plat.eyebrow">Digital Engineering</span></p>
+        <p class="eyebrow"><span class="eyebrow__no">02</span><span class="eyebrow__ai" aria-hidden="true"><img src="icons/ai-agent-color.png" alt="" width="22" height="22" /></span><span data-i18n="plat.eyebrow">Digital Engineering</span></p>
         <p class="index-head__note">Simulate / Predict /<br />Decide</p>
       </div>
       <div class="index-head__main">
@@ -425,7 +425,7 @@
   <div class="wrap">
     <div class="index-head">
       <div class="index-head__side reveal">
-        <p class="eyebrow"><span class="eyebrow__no">03</span><span data-i18n="div.eyebrow">Hai bộ phận, một hệ thống</span></p>
+        <p class="eyebrow"><span class="eyebrow__no">03</span><i class="icon icon--circuit" aria-hidden="true"></i><span data-i18n="div.eyebrow">Hai bộ phận, một hệ thống</span></p>
         <p class="index-head__note">Hardware / Software</p>
       </div>
       <div class="index-head__main">
@@ -483,7 +483,7 @@
   <div class="wrap">
     <div class="lab reveal">
       <div class="lab__copy">
-        <p class="eyebrow eyebrow--light"><span class="eyebrow__no">04</span><span data-i18n="lab.eyebrow">Young AI Innovators Lab</span></p>
+        <p class="eyebrow eyebrow--light"><span class="eyebrow__no">04</span><i class="icon icon--graduation-cap" aria-hidden="true"></i><span data-i18n="lab.eyebrow">Young AI Innovators Lab</span></p>
         <h2 class="h2" data-i18n="lab.h2">Ươm mầm thế hệ nhà sáng tạo AI tiếp theo.</h2>
         <p class="lede lede--dark" data-i18n="lab.d">
           Chương trình của AsterTech dành cho học sinh, sinh viên và nghiên cứu viên trẻ: học qua dự án thật, hướng dẫn bởi những kỹ sư đang làm việc mỗi ngày.
@@ -513,7 +513,7 @@
 <section class="section" id="contact">
   <div class="wrap contact">
     <div class="contact__copy">
-      <p class="eyebrow reveal"><span class="eyebrow__no">05</span><span data-i18n="ct.eyebrow">Liên hệ</span></p>
+      <p class="eyebrow reveal"><span class="eyebrow__no">05</span><i class="icon icon--mail" aria-hidden="true"></i><span data-i18n="ct.eyebrow">Liên hệ</span></p>
       <h2 class="h2 reveal" style="--d:1" data-i18n="ct.h2">Nói với chúng tôi về bài toán của bạn.</h2>
       <p class="lede reveal" style="--d:2" data-i18n="ct.d">
         Mô tả ngắn về hệ thống, vật liệu hoặc quy trình bạn đang cố gắng cải thiện. Đội ngũ kỹ thuật sẽ phản hồi trong vòng hai ngày làm việc.
@@ -538,23 +538,23 @@
     <form class="form reveal" id="form" style="--d:2" novalidate>
       <div class="field-row">
         <div class="field">
-          <label for="f-name" data-i18n="ct.name">Họ và tên</label>
+          <label for="f-name"><i class="icon icon--user" aria-hidden="true"></i><span data-i18n="ct.name">Họ và tên</span></label>
           <input id="f-name" name="name" type="text" autocomplete="name" required data-i18n-ph="ct.name.ph" placeholder="Nguyễn Minh Anh" />
         </div>
         <div class="field">
-          <label for="f-email" data-i18n="ct.email">Email công việc</label>
+          <label for="f-email"><i class="icon icon--email" aria-hidden="true"></i><span data-i18n="ct.email">Email công việc</span></label>
           <input id="f-email" name="email" type="email" autocomplete="email" required data-i18n-ph="ct.email.ph" placeholder="ban@congty.com" />
         </div>
       </div>
       <div class="field">
-        <label for="f-org" data-i18n="ct.org">Tổ chức</label>
+        <label for="f-org"><i class="icon icon--briefcase" aria-hidden="true"></i><span data-i18n="ct.org">Tổ chức</span></label>
         <input id="f-org" name="org" type="text" autocomplete="organization" data-i18n-ph="ct.org.ph" placeholder="Tên công ty / viện nghiên cứu" />
       </div>
       <div class="field">
-        <label for="f-msg" data-i18n="ct.msg">Bài toán của bạn</label>
+        <label for="f-msg"><i class="icon icon--chat" aria-hidden="true"></i><span data-i18n="ct.msg">Bài toán của bạn</span></label>
         <textarea id="f-msg" name="message" rows="4" required data-i18n-ph="ct.msg.ph" placeholder="Chúng tôi đang tìm cách giảm khối lượng và nhiệt cho một linh kiện vi điện tử…"></textarea>
       </div>
-      <button class="btn btn--primary btn--block btn--lg" type="submit" data-i18n="ct.send">Gửi yêu cầu</button>
+      <button class="btn btn--primary btn--block btn--lg" type="submit"><i class="icon icon--paper-plane" aria-hidden="true"></i><span data-i18n="ct.send">Gửi yêu cầu</span></button>
       <p class="form__note" data-i18n="ct.note">Thông tin của bạn chỉ được dùng để phản hồi yêu cầu này.</p>
       <p class="form__err" id="formErr" role="alert" hidden data-i18n="ct.err">Vui lòng điền các trường bắt buộc và dùng email hợp lệ.</p>
       <p class="form__ok" id="formOk" role="status" hidden data-i18n="ct.ok">Đã ghi nhận. Chúng tôi sẽ liên hệ với bạn sớm.</p>

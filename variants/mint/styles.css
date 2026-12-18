@@ -157,6 +157,7 @@ ul { padding: 0; list-style: none; }
 .btn--sm { min-height: 36px; padding: 0 16px; font-size: 13.5px; }
 .btn--lg { min-height: 52px; padding: 0 28px; font-size: 16px; }
 .btn--block { width: 100%; }
+.btn .icon { width: 17px; height: 17px; }
 
 .btn--primary {
   background: var(--accent);
@@ -685,13 +686,29 @@ ul { padding: 0; list-style: none; }
 .head--center .lede { margin-inline: auto; }
 
 .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   font-size: 12.5px;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--accent-deep);
 }
+.eyebrow .icon { width: 15px; height: 15px; }
 .eyebrow--light { color: #5eead4; }
+.eyebrow__ai {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  margin: -7px 2px -7px 0;
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  box-shadow: 0 8px 20px -8px rgba(4, 33, 31, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+.eyebrow__ai img { display: block; width: 24px; height: 24px; }
 
 .h2 {
   margin-top: 12px;
@@ -719,7 +736,6 @@ ul { padding: 0; list-style: none; }
 .icon--rocket { --icon: url("icons/rocket.png"); }
 .icon--processor { --icon: url("icons/processor.png"); }
 .icon--layers { --icon: url("icons/layers.png"); }
-.icon--mind-map { --icon: url("icons/mind-map.png"); }
 .icon--solar-panel { --icon: url("icons/solar-panel.png"); }
 .icon--virtual-reality { --icon: url("icons/virtual-reality.png"); }
 .icon--activity { --icon: url("icons/activity.png"); }
@@ -731,6 +747,16 @@ ul { padding: 0; list-style: none; }
 .icon--globe { --icon: url("icons/globe.png"); }
 .icon--marker { --icon: url("icons/marker.png"); }
 .icon--graduation-cap { --icon: url("icons/graduation-cap.png"); }
+.icon--ai-agent { --icon: url("icons/ai-agent.png"); }
+.icon--lightning-bolt { --icon: url("icons/lightning-bolt.png"); }
+.icon--circuit { --icon: url("icons/circuit.png"); }
+.icon--mail { --icon: url("icons/mail.png"); }
+.icon--calendar { --icon: url("icons/calendar.png"); }
+.icon--user { --icon: url("icons/user.png"); }
+.icon--email { --icon: url("icons/email.png"); }
+.icon--briefcase { --icon: url("icons/briefcase.png"); }
+.icon--chat { --icon: url("icons/chat.png"); }
+.icon--paper-plane { --icon: url("icons/paper-plane.png"); }
 
 /* ---------- Capabilities bento ---------- */
 .bento {
@@ -1207,12 +1233,21 @@ ul { padding: 0; list-style: none; }
 .field { margin-bottom: 16px; }
 .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .field label {
-  display: block;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   margin-bottom: 7px;
   font-size: 13.5px;
   font-weight: 600;
   color: #334746;
 }
+.field label .icon {
+  width: 14px;
+  height: 14px;
+  color: var(--accent);
+  transition: color 0.2s ease;
+}
+.field:focus-within label .icon { color: var(--accent-deep); }
 .field input,
 .field textarea {
   width: 100%;
@@ -1537,7 +1572,8 @@ html.is-switching [data-i18n-ph] { opacity: 0.25; }
   .marquee { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
   .js .reveal { opacity: 1; transform: none; transition: none; }
   .btn, .card, .card .art, .card__more svg, .dot, .lang__thumb, .sheet__panel,
-  .modal__link svg, .modal__close, .card__icon, .slide__icon, .panel__icon { transition-duration: 0.01ms !important; }
+  .modal__link svg, .modal__close, .card__icon, .slide__icon, .panel__icon,
+  .field label .icon { transition-duration: 0.01ms !important; }
   .modal[open] .modal__panel,
   .modal::backdrop { animation: none; }
 }
