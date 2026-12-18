@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>AsterTech — Giải bài toán khó nhất của hard-tech</title>
+<meta name="description" content="AsterTech kết hợp phần cứng tiên tiến và phần mềm AI/ML để tạo ra giải pháp cho hệ thống trọng yếu: siêu thanh, vi điện tử, vật liệu chiến lược, kỹ thuật số và năng lượng sạch." />
+<meta name="theme-color" content="#f7fbfa" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="fonts/inter-vietnamese.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<a class="skip" href="#main" data-i18n="a11y.skip">Bỏ qua điều hướng</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="#top" aria-label="AsterTech">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><g stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 2.8v18.4M4 7.4l16 9.2M20 7.4 4 16.6"/></g></svg>
+      </span>
+      <span class="brand__word">AsterTech</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#capabilities" data-i18n="nav.capabilities">Năng lực</a>
+      <a href="#platform" data-i18n="nav.platform">Nền tảng</a>
+      <a href="#divisions" data-i18n="nav.divisions">Bộ phận</a>
+      <a href="#lab" data-i18n="nav.lab">Lab</a>
+    </nav>
+
+    <div class="nav__actions">
+      <div class="lang" role="group" aria-label="Language">
+        <button class="lang__btn is-active" data-lang="vi" type="button" aria-pressed="true">VI</button>
+        <button class="lang__btn" data-lang="en" type="button" aria-pressed="false">EN</button>
+        <span class="lang__thumb" aria-hidden="true"></span>
+      </div>
+      <a class="btn btn--primary btn--sm nav__cta" href="#contact" data-i18n="nav.cta">Đặt lịch</a>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MOBILE SHEET ============ -->
+<div class="sheet" id="sheet" aria-hidden="true">
+  <div class="sheet__panel" role="dialog" aria-modal="true" aria-label="Menu">
+    <nav class="sheet__links">
+      <a href="#capabilities" data-i18n="nav.capabilities">Năng lực</a>
+      <a href="#platform" data-i18n="nav.platform">Nền tảng</a>
+      <a href="#divisions" data-i18n="nav.divisions">Bộ phận</a>
+      <a href="#lab" data-i18n="nav.lab">Lab</a>
+      <a href="#contact" data-i18n="nav.contact">Liên hệ</a>
+    </nav>
+    <div class="sheet__lang">
+      <button class="lang__btn" data-lang="vi" type="button">Tiếng Việt</button>
+      <button class="lang__btn" data-lang="en" type="button">English</button>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero__bg" aria-hidden="true"></div>
+
+  <div class="wrap hero__inner">
+    <p class="tagpill reveal" style="--d:0">
+      <span class="tagpill__dot" aria-hidden="true"></span>
+      <span data-i18n="hero.eyebrow">Dayton, Ohio · Kỹ thuật cho hệ thống trọng yếu</span>
+    </p>
+
+    <h1 class="display reveal" style="--d:1">
+      <span data-i18n="hero.h1a">Giải bài toán khó nhất</span><br />
+      <span class="grad" data-i18n="hero.h1b">của hard-tech.</span>
+    </h1>
+
+    <p class="lede reveal" style="--d:2" data-i18n="hero.lede">
+      AsterTech kết hợp phần cứng tiên tiến và phần mềm AI/ML để tạo ra giải pháp cho các hệ thống trọng yếu — từ siêu thanh, vi điện tử đến chuỗi cung ứng vật liệu chiến lược.
+    </p>
+
+    <div class="hero__cta reveal" style="--d:3">
+      <a class="btn btn--primary btn--lg" href="#contact" data-i18n="hero.cta1">Đặt lịch trao đổi</a>
+      <a class="btn btn--outline btn--lg" href="#capabilities" data-i18n="hero.cta2">Khám phá năng lực</a>
+    </div>
+
+    <!-- Light platform mock -->
+    <div class="stage reveal" style="--d:4" aria-hidden="true">
+      <div class="stage__card">
+        <div class="stage__bar">
+          <span class="stage__dots"><i></i><i></i><i></i></span>
+          <span class="stage__name">AsterTech · digital triplet</span>
+          <span class="chip chip--live"><i></i>live</span>
+        </div>
+
+        <div class="stage__body">
+          <div class="stage__main">
+            <div class="stage__head">
+              <div>
+                <span class="stage__eyebrow">MULTI-PHYSICS SOLVER</span>
+                <strong>flow field · mach 7</strong>
+              </div>
+              <span class="chip chip--teal">12.4k cells/s</span>
+            </div>
+            <svg viewBox="0 0 460 180" preserveAspectRatio="none" class="stage__chart">
+              <defs>
+                <linearGradient id="mFlow" x1="0" x2="1">
+                  <stop offset="0" stop-color="#14b8a6" stop-opacity=".15"/>
+                  <stop offset=".5" stop-color="#0d9488"/>
+                  <stop offset="1" stop-color="#0ea5e9" stop-opacity=".5"/>
+                </linearGradient>
+                <linearGradient id="mFill" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#14b8a6" stop-opacity=".22"/>
+                  <stop offset="1" stop-color="#14b8a6" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <g stroke="#e4eeeb" stroke-width="1">
+                <path d="M0 36h460M0 72h460M0 108h460M0 144h460"/>
+                <path d="M92 0v180M184 0v180M276 0v180M368 0v180"/>
+              </g>
+              <path d="M0 150 C 70 150, 96 96, 150 104 S 250 150, 310 112 S 400 54, 460 66 L460 180 L0 180Z" fill="url(#mFill)"/>
+              <path d="M0 150 C 70 150, 96 96, 150 104 S 250 150, 310 112 S 400 54, 460 66" fill="none" stroke="url(#mFlow)" stroke-width="2.4"/>
+              <path d="M0 128 C 76 128, 100 70, 160 78 S 262 124, 320 88 S 410 34, 460 44" fill="none" stroke="#0ea5e9" stroke-width="1.5" opacity=".45"/>
+              <path d="M0 162 C 60 162, 110 126, 170 132 S 270 166, 330 136 S 414 92, 460 100" fill="none" stroke="#f59e0b" stroke-width="1.4" opacity=".5"/>
+              <circle cx="310" cy="112" r="4.5" fill="#0d9488"/>
+              <circle cx="310" cy="112" r="12" fill="none" stroke="#0d9488" opacity=".35"/>
+              <circle cx="150" cy="104" r="3.5" fill="#0ea5e9"/>
+            </svg>
+            <div class="stage__foot">
+              <span>iteration 03 / 12</span>
+              <span>convergence 0.94</span>
+              <span>Δ 0.04</span>
+            </div>
+          </div>
+
+          <div class="stage__side">
+            <div class="mini mini--lattice">
+              <span class="mini__label">lattice · al-si</span>
+              <svg viewBox="0 0 120 76" aria-hidden="true">
+                <defs>
+                  <pattern id="mHex" width="22" height="19" patternUnits="userSpaceOnUse">
+                    <path d="M11 0l11 9.5-11 9.5L0 9.5z" fill="none" stroke="#0d9488" stroke-opacity=".35" stroke-width="1"/>
+                    <circle cx="11" cy="9.5" r="1.4" fill="#0d9488" fill-opacity=".7"/>
+                  </pattern>
+                </defs>
+                <rect width="120" height="76" fill="url(#mHex)"/>
+              </svg>
+            </div>
+            <div class="mini mini--bars">
+              <span class="mini__label">thermal budget</span>
+              <div class="mbars">
+                <i style="--h:36%"></i><i style="--h:64%"></i><i style="--h:48%"></i><i style="--h:86%"></i><i style="--h:58%"></i><i style="--h:96%"></i><i style="--h:70%"></i><i style="--h:50%"></i>
+              </div>
+            </div>
+            <div class="mini mini--metrics">
+              <div class="mrow"><span>mass</span><b>−18.4%</b></div>
+              <div class="mrow"><span>cycles</span><b>3.2k</b></div>
+              <div class="mrow"><span>confidence</span><b class="ok">0.94</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="float float--a">
+        <span class="float__dot"></span>
+        <div><b>AI forecast</b><em>predicted failure · 0.07%</em></div>
+      </div>
+      <div class="float float--b">
+        <span class="float__dot float__dot--amber"></span>
+        <div><b>Mass −18.4%</b><em>within thermal budget</em></div>
+      </div>
+    </div>
+
+    <dl class="stats reveal" style="--d:5">
+      <div><dd>15+</dd><dt data-i18n="stats.1k">Đối tác nghiên cứu</dt></div>
+      <div><dd>07</dd><dt data-i18n="stats.2k">Lĩnh vực R&amp;D</dt></div>
+      <div><dd>02</dd><dt data-i18n="stats.3k">Bộ phận tích hợp</dt></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ PARTNERS ============ -->
+<section class="trust">
+  <div class="wrap">
+    <p class="trust__label reveal" data-i18n="partners.label">Đồng hành cùng các viện nghiên cứu và đối tác công nghiệp</p>
+  </div>
+  <div class="marquee" aria-label="Partners">
+    <div class="marquee__track">
+      <ul class="marquee__list">
+        <li>AFRL</li><li>PNNL</li><li>Duke University</li><li>Ohio State</li><li>IBM</li><li>University of Dayton</li><li>UIUC</li><li>NSTXL</li><li>Tech Dayton</li><li>University of Florida</li>
+      </ul>
+      <ul class="marquee__list" aria-hidden="true">
+        <li>AFRL</li><li>PNNL</li><li>Duke University</li><li>Ohio State</li><li>IBM</li><li>University of Dayton</li><li>UIUC</li><li>NSTXL</li><li>Tech Dayton</li><li>University of Florida</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CAPABILITIES ============ -->
+<section class="section" id="capabilities">
+  <div class="wrap">
+    <div class="head head--center">
+      <p class="eyebrow reveal" data-i18n="cap.eyebrow">Năng lực</p>
+      <h2 class="h2 reveal" style="--d:1" data-i18n="cap.h2">Từ phân tử đến hệ thống.</h2>
+      <p class="lede reveal" style="--d:2" data-i18n="cap.lede">
+        Bảy lĩnh vực, một đội ngũ. Chúng tôi đi trọn đường từ thiết kế vật liệu, chế tạo linh kiện đến hệ thống đã được kiểm chứng.
+      </p>
+    </div>
+
+    <div class="bento">
+      <!-- Defense -->
+      <article class="card reveal" style="--d:0">
+        <button class="card__hit" type="button" data-cap="def" aria-haspopup="dialog" aria-controls="capDialog" aria-label="Tìm hiểu thêm"></button>
+        <span class="card__icon tone-teal" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7.5"/><circle cx="12" cy="12" r="2.4"/><path d="M12 2v2.6M12 19.4V22M2 12h2.6M19.4 12H22M12 12l6-6"/></svg>
+        </span>
+        <div class="card__body">
+          <p class="card__kicker" data-i18n="cap.def.k">Defense</p>
+          <h3 data-i18n="cap.def.t">Đổi mới lấy nhiệm vụ làm trọng tâm</h3>
+          <p data-i18n="cap.def.d">Bắt đầu từ bài toán khó nhất của khách hàng, rồi làm ngược lại để tìm ra công nghệ có thể giải nó.</p>
+          <span class="card__more" aria-hidden="true"><span data-i18n="cap.more">Tìm hiểu thêm</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4 12.5 8l-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+        <svg class="art art--radar" viewBox="0 0 200 200" aria-hidden="true" fill="none" stroke="currentColor">
+          <circle cx="100" cy="100" r="30" opacity=".3"/><circle cx="100" cy="100" r="58" opacity=".2"/><circle cx="100" cy="100" r="84" opacity=".12"/>
+          <path d="M100 100 168 54" stroke-width="1.6" opacity=".6"/>
+          <circle cx="140" cy="70" r="3.6" fill="currentColor" stroke="none"/>
+        </svg>
+      </article>
+
+      <!-- Hypersonics -->
+      <article class="card reveal" style="--d:1">
+        <button class="card__hit" type="button" data-cap="hyp" aria-haspopup="dialog" aria-controls="capDialog" aria-label="Tìm hiểu thêm"></button>
+        <span class="card__icon tone-blue" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h11M3 12h16M3 16h8"/><path d="M17 6.5 21 12l-4 5.5"/></svg>
+        </span>
+        <div class="card__body">
+          <p class="card__kicker" data-i18n="cap.hyp.k">Hypersonics</p>
+          <h3 data-i18n="cap.hyp.t">Siêu thanh</h3>
+          <p data-i18n="cap.hyp.d">Khoa học tiên tiến, chế tạo chính xác và mô hình hoá động lực học cho tốc độ lẫn độ chính xác vượt trội.</p>
+          <span class="card__more" aria-hidden="true"><span data-i18n="cap.more">Tìm hiểu thêm</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4 12.5 8l-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+        <svg class="art art--streaks" viewBox="0 0 200 120" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round">
+          <path d="M8 30h150" stroke-width="2.2" opacity=".55"/><path d="M8 52h118" opacity=".35"/><path d="M8 74h92" opacity=".22"/><path d="M8 96h64" opacity=".14"/>
+        </svg>
+      </article>
+
+      <!-- Microelectronics -->
+      <article class="card reveal" style="--d:2">
+        <button class="card__hit" type="button" data-cap="micro" aria-haspopup="dialog" aria-controls="capDialog" aria-label="Tìm hiểu thêm"></button>
+        <span class="card__icon tone-orange" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2"/><rect x="10.4" y="10.4" width="3.2" height="3.2" rx=".6"/><path d="M9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/></svg>
+        </span>
+        <div class="card__body">
+          <p class="card__kicker" data-i18n="cap.micro.k">Microelectronics</p>
+          <h3 data-i18n="cap.micro.t">Vi điện tử</h3>
+          <p data-i18n="cap.micro.d">Kỹ thuật quy trình cho các node bán dẫn thu nhỏ, kèm giải pháp bảo mật chuỗi cung ứng.</p>
+          <span class="card__more" aria-hidden="true"><span data-i18n="cap.more">Tìm hiểu thêm</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4 12.5 8l-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+        <svg class="art art--die" viewBox="0 0 160 160" aria-hidden="true" fill="none" stroke="currentColor">
+          <rect x="34" y="34" width="92" height="92" rx="10" opacity=".45"/>
+          <path d="M34 62h92M34 90h92M62 34v92M90 34v92" opacity=".28"/>
+          <rect x="66" y="66" width="28" height="28" rx="5" opacity=".8"/>
+        </svg>
+      </article>
+
+      <!-- Critical materials -->
+      <article class="card reveal" style="--d:3">
+        <button class="card__hit" type="button" data-cap="mat" aria-haspopup="dialog" aria-controls="capDialog" aria-label="Tìm hiểu thêm"></button>
+        <span class="card__icon tone-berry" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17.5" r="2.2"/><circle cx="12" cy="6" r="2.2"/><circle cx="18.5" cy="16" r="2.2"/><path d="M7.2 15.8 10.4 8M13.8 7.6l3.3 6.3M7.7 17.2l8.6-1"/></svg>
+        </span>
+        <div class="card__body">
+          <p class="card__kicker" data-i18n="cap.mat.k">Critical Materials</p>
+          <h3 data-i18n="cap.mat.t">Chuỗi cung ứng vật liệu chiến lược</h3>
+          <p data-i18n="cap.mat.d">Giải pháp tích hợp phần cứng và phần mềm để vận hành chuỗi cung ứng an toàn, minh bạch và hiệu quả.</p>
+          <span class="card__more" aria-hidden="true"><span data-i18n="cap.more">Tìm hiểu thêm</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4 12.5 8l-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+        <svg class="art art--nodes" viewBox="0 0 220 140" aria-hidden="true" fill="none" stroke="currentColor">
+          <path d="M36 104 88 48l58 34 44-48M88 48l58 74M146 82l44-48" opacity=".3"/>
+          <g fill="currentColor" stroke="none"><circle cx="36" cy="104" r="4"/><circle cx="88" cy="48" r="5"/><circle cx="146" cy="82" r="4"/><circle cx="190" cy="34" r="3.2"/><circle cx="146" cy="122" r="3"/></g>
+        </svg>
+      </article>
+
+      <!-- Digital engineering -->
+      <article class="card reveal" style="--d:4">
+        <button class="card__hit" type="button" data-cap="dig" aria-haspopup="dialog" aria-controls="capDialog" aria-label="Tìm hiểu thêm"></button>
+        <span class="card__icon tone-indigo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 20 7.5v9L12 21l-8-4.5v-9z"/><path d="M12 12 20 7.5M12 12v9M12 12 4 7.5"/></svg>
+        </span>
+        <div class="card__body">
+          <p class="card__kicker" data-i18n="cap.dig.k">Digital Engineering</p>
+          <h3 data-i18n="cap.dig.t">Kỹ thuật số</h3>
+          <p data-i18n="cap.dig.d">Nền tảng “digital triplet” do AI dẫn dắt — vượt ra ngoài khuôn khổ digital twin hiện nay.</p>
+          <span class="card__more" aria-hidden="true"><span data-i18n="cap.more">Tìm hiểu thêm</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4 12.5 8l-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+        <svg class="art art--cube" viewBox="0 0 160 160" aria-hidden="true" fill="none" stroke="currentColor">
+          <g opacity=".4"><path d="M80 28l48 26v52l-48 26-48-26V54z"/><path d="M80 28v52M80 80l48 26M80 80 32 106"/></g>
+          <path d="M80 80v52" opacity=".85"/>
+        </svg>
+      </article>
+
+      <!-- Clean energy -->
+      <article class="card reveal" style="--d:5">
+        <button class="card__hit" type="button" data-cap="nrg" aria-haspopup="dialog" aria-controls="capDialog" aria-label="Tìm hiểu thêm"></button>
+        <span class="card__icon tone-amber" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+        </span>
+        <div class="card__body">
+          <p class="card__kicker" data-i18n="cap.nrg.k">Clean Energy</p>
+          <h3 data-i18n="cap.nrg.t">Năng lượng sạch</h3>
+          <p data-i18n="cap.nrg.d">Công nghệ mặt trời chi phí thấp thế hệ mới, giải bài toán nguyên liệu và xử lý độc chất.</p>
+          <span class="card__more" aria-hidden="true"><span data-i18n="cap.more">Tìm hiểu thêm</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4 12.5 8l-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+        <svg class="art art--sun" viewBox="0 0 160 120" aria-hidden="true" fill="none" stroke="currentColor">
+          <circle cx="80" cy="96" r="18" opacity=".8"/>
+          <path d="M22 96h116M34 78h92M46 60h68" opacity=".35"/>
+          <path d="M80 96 52 22M80 96l28-74" opacity=".25"/>
+        </svg>
+      </article>
+
+      <!-- AR / VR -->
+      <article class="card card--wide reveal" style="--d:6">
+        <button class="card__hit" type="button" data-cap="xr" aria-haspopup="dialog" aria-controls="capDialog" aria-label="Tìm hiểu thêm"></button>
+        <span class="card__icon tone-green" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5h17a1.5 1.5 0 0 1 1.5 1.5v4.4a2.6 2.6 0 0 1-4.6 1.6L15.8 14h-7.6l-1.6 2a2.6 2.6 0 0 1-4.6-1.6V10a1.5 1.5 0 0 1 1.5-1.5Z"/><circle cx="9" cy="12" r="1.4"/><circle cx="15" cy="12" r="1.4"/></svg>
+        </span>
+        <div class="card__body">
+          <p class="card__kicker" data-i18n="cap.xr.k">AR · VR</p>
+          <h3 data-i18n="cap.xr.t">Đào tạo nhập vai</h3>
+          <p data-i18n="cap.xr.d">Trải nghiệm huấn luyện tương tác dùng thực tế ảo và tăng cường, giúp nâng cao kỹ năng và khả năng ghi nhớ trong nhiều ngành.</p>
+          <span class="card__more" aria-hidden="true"><span data-i18n="cap.more">Tìm hiểu thêm</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4 12.5 8l-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+        <svg class="art art--xr" viewBox="0 0 280 120" aria-hidden="true" fill="none" stroke="currentColor">
+          <rect x="36" y="26" width="208" height="68" rx="26" opacity=".45"/>
+          <circle cx="108" cy="60" r="17" opacity=".65"/><circle cx="172" cy="60" r="17" opacity=".65"/>
+          <path d="M125 60h30" opacity=".4"/>
+          <path d="M36 48c-12 0-16 5-16 12s6 12 16 12M244 48c12 0 16 5 16 12s-6 12-16 12" opacity=".28"/>
+        </svg>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PLATFORM / TRIPLET ============ -->
+<section class="section platform" id="platform">
+  <div class="wrap">
+    <div class="head head--center head--dark">
+      <p class="eyebrow eyebrow--light reveal" data-i18n="plat.eyebrow">Digital Engineering</p>
+      <h2 class="h2 reveal" style="--d:1" data-i18n="plat.h2">Một bản sao số biết nghĩ trước.</h2>
+      <p class="lede lede--dark reveal" style="--d:2" data-i18n="plat.lede">
+        Digital triplet của AsterTech không chỉ mô phỏng hệ thống. Nó dự đoán điều gì sắp xảy ra, đề xuất thay đổi và học lại từ mỗi vòng thiết kế.
+      </p>
+    </div>
+
+    <div class="carousel reveal" id="carousel" style="--d:3" tabindex="0" role="group" aria-roledescription="carousel" aria-label="Digital triplet">
+      <div class="carousel__viewport">
+        <div class="carousel__track" id="track">
+
+          <article class="slide">
+            <div class="slide__text">
+              <span class="slide__num">01</span>
+              <h3 data-i18n="plat.s1.t">Mô phỏng</h3>
+              <p data-i18n="plat.s1.d">Mô hình đa vật lý chạy song song với phần cứng thật, cập nhật theo thời gian thực thay vì chờ một lần chạy thử.</p>
+            </div>
+            <div class="slide__viz viz--sim">
+              <div class="viz__grid"></div>
+              <svg viewBox="0 0 340 190" fill="none" aria-hidden="true">
+                <path d="M0 146 C 64 146, 74 64, 126 78 S 212 156, 266 100 S 314 44, 340 56" stroke="#0d9488" stroke-width="2.4"/>
+                <path d="M0 162 C 64 162, 84 96, 138 108 S 222 172, 274 126 S 320 74, 340 82" stroke="#0ea5e9" stroke-width="1.6" opacity=".55"/>
+                <path d="M0 130 C 60 130, 70 42, 122 54 S 208 132, 262 80 S 316 24, 340 32" stroke="#f59e0b" stroke-width="1.4" opacity=".6"/>
+                <circle cx="266" cy="100" r="5" fill="#0d9488"/>
+                <circle cx="266" cy="100" r="14" stroke="#0d9488" opacity=".3"/>
+              </svg>
+              <span class="viz__tag">solver · 12.4k cells/s</span>
+            </div>
+          </article>
+
+          <article class="slide">
+            <div class="slide__text">
+              <span class="slide__num">02</span>
+              <h3 data-i18n="plat.s2.t">Dự đoán</h3>
+              <p data-i18n="plat.s2.d">Mô hình AI dự báo hỏng hóc, độ bền và dung sai trước khi một chi tiết được chế tạo — tiết kiệm cả tháng thử nghiệm.</p>
+            </div>
+            <div class="slide__viz viz--pred">
+              <div class="viz__grid"></div>
+              <svg viewBox="0 0 340 190" fill="none" aria-hidden="true">
+                <g stroke="#d5e5e1"><path d="M0 48h340M0 96h340M0 144h340"/></g>
+                <path d="M0 158 C 74 156, 118 126, 160 110 S 244 70, 340 32" stroke="#0d9488" stroke-width="2.4" stroke-dasharray="6 6"/>
+                <path d="M0 150 C 74 146, 118 110, 160 94 S 244 50, 340 14" stroke="#0ea5e9" stroke-width="1.3" opacity=".4"/>
+                <circle cx="246" cy="68" r="6" fill="#f59e0b"/>
+                <circle cx="246" cy="68" r="15" stroke="#f59e0b" opacity=".4"/>
+                <rect x="262" y="40" width="64" height="26" rx="13" fill="#fff4e6"/>
+                <text x="294" y="57" text-anchor="middle" font-size="11" font-family="Inter, sans-serif" font-weight="600" fill="#b45309">0.07%</text>
+              </svg>
+              <span class="viz__tag">predicted failure · 0.07%</span>
+            </div>
+          </article>
+
+          <article class="slide">
+            <div class="slide__text">
+              <span class="slide__num">03</span>
+              <h3 data-i18n="plat.s3.t">Ra quyết định</h3>
+              <p data-i18n="plat.s3.d">Đề xuất tham số thiết kế và tự động cân bằng đánh đổi giữa khối lượng, nhiệt và chi phí — con người vẫn là người chốt.</p>
+            </div>
+            <div class="slide__viz viz--dec">
+              <div class="viz__grid"></div>
+              <div class="dec__rows">
+                <div class="dec__row"><span>mass</span><b>−18%</b><i style="--w:72%"></i></div>
+                <div class="dec__row"><span>thermal</span><b>−9%</b><i style="--w:54%"></i></div>
+                <div class="dec__row"><span>cost</span><b>−12%</b><i style="--w:63%"></i></div>
+                <div class="dec__row"><span>yield</span><b class="ok">+6%</b><i style="--w:88%"></i></div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <div class="carousel__foot">
+        <div class="dots" id="dots" role="tablist" aria-label="Slides">
+          <button class="dot is-active" type="button" role="tab" aria-selected="true" aria-label="01"></button>
+          <button class="dot" type="button" role="tab" aria-selected="false" aria-label="02"></button>
+          <button class="dot" type="button" role="tab" aria-selected="false" aria-label="03"></button>
+        </div>
+        <p class="carousel__hint" data-i18n="plat.hint">Kéo để khám phá</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DIVISIONS ============ -->
+<section class="section section--soft" id="divisions">
+  <div class="wrap">
+    <div class="head head--center">
+      <p class="eyebrow reveal" data-i18n="div.eyebrow">Hai bộ phận, một hệ thống</p>
+      <h2 class="h2 reveal" style="--d:1" data-i18n="div.h2">Phần cứng và phần mềm, không tách rời.</h2>
+      <p class="lede reveal" style="--d:2" data-i18n="div.lede">
+        Đội ngũ vật liệu và đội ngũ AI ngồi cùng một bàn. Đó là lý do một thay đổi thiết kế có thể đi từ wafer đến mô hình trong cùng một tuần.
+      </p>
+    </div>
+
+    <div class="split">
+      <article class="panel panel--hw reveal">
+        <div class="panel__top">
+          <span class="panel__tag" data-i18n="div.hw.tag">Hardware</span>
+          <h3 data-i18n="div.hw.t">Khoa học vật liệu tiên tiến</h3>
+          <p data-i18n="div.hw.d">Phát triển vật liệu, chi tiết và linh kiện mới — hoặc nâng hiệu năng của những thứ đã có bằng quy trình tiên tiến.</p>
+        </div>
+        <ul class="list">
+          <li data-i18n="div.hw.l1">Additive manufacturing — chi tiết chính xác, xây từng lớp</li>
+          <li data-i18n="div.hw.l2">Self-assembly / printing — để vật liệu tự lắp ráp</li>
+          <li data-i18n="div.hw.l3">CVD / ALD — màng mỏng và lớp phủ tiên tiến</li>
+        </ul>
+        <div class="panel__foot">
+          <p class="panel__out" data-i18n="div.hw.out">Prototype cho hệ thống trọng yếu, sản lượng thấp trực tiếp đến khách hàng, tích hợp vào nền tảng DoD.</p>
+        </div>
+      </article>
+
+      <article class="panel panel--sw reveal" style="--d:1">
+        <div class="panel__top">
+          <span class="panel__tag" data-i18n="div.sw.tag">Software</span>
+          <h3 data-i18n="div.sw.t">Tăng tốc bằng AI/ML</h3>
+          <p data-i18n="div.sw.d">Phần mềm không phải lớp phủ lên phần cứng. Nó là thứ khiến phần cứng học được, tự tối ưu và chạy nhanh hơn.</p>
+        </div>
+        <ul class="list">
+          <li data-i18n="div.sw.l1">Giải pháp AI/ML — thuật toán tối ưu hiệu năng</li>
+          <li data-i18n="div.sw.l2">Tự động hoá quy trình — workflow nhanh, ít lỗi</li>
+          <li data-i18n="div.sw.l3">Công cụ system engineering — thiết kế và tích hợp gọn hơn</li>
+        </ul>
+        <div class="panel__foot">
+          <p class="panel__out" data-i18n="div.sw.out">Vòng đời phát triển ngắn hơn nhờ tự động hoá thông minh; tích hợp phần cứng–phần mềm tối ưu cho hệ thống quốc phòng.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LAB ============ -->
+<section class="section section--tight" id="lab">
+  <div class="wrap">
+    <div class="lab reveal">
+      <div class="lab__copy">
+        <p class="eyebrow eyebrow--light" data-i18n="lab.eyebrow">Young AI Innovators Lab</p>
+        <h2 class="h2" data-i18n="lab.h2">Ươm mầm thế hệ nhà sáng tạo AI tiếp theo.</h2>
+        <p class="lede lede--dark" data-i18n="lab.d">
+          Chương trình của AsterTech dành cho học sinh, sinh viên và nghiên cứu viên trẻ: học qua dự án thật, hướng dẫn bởi những kỹ sư đang làm việc mỗi ngày.
+        </p>
+        <a class="btn btn--white btn--lg" href="https://astertechs.com/young-ai-innovators-lab" target="_blank" rel="noopener" data-i18n="lab.cta">Khám phá chương trình</a>
+      </div>
+      <div class="lab__art" aria-hidden="true">
+        <div class="lab__glow"></div>
+        <svg viewBox="0 0 320 320" fill="none">
+          <g stroke="currentColor" opacity=".45">
+            <ellipse cx="160" cy="160" rx="132" ry="54" transform="rotate(-24 160 160)"/>
+            <ellipse cx="160" cy="160" rx="132" ry="54" transform="rotate(24 160 160)"/>
+            <circle cx="160" cy="160" r="94" opacity=".6"/>
+          </g>
+          <circle cx="160" cy="160" r="11" fill="currentColor"/>
+          <circle cx="262" cy="108" r="5.5" fill="currentColor" opacity=".85"/>
+          <circle cx="66" cy="206" r="4.5" fill="currentColor" opacity=".7"/>
+          <circle cx="112" cy="74" r="3.5" fill="currentColor" opacity=".55"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section section--soft" id="contact">
+  <div class="wrap contact">
+    <div class="contact__copy">
+      <p class="eyebrow reveal" data-i18n="ct.eyebrow">Liên hệ</p>
+      <h2 class="h2 reveal" style="--d:1" data-i18n="ct.h2">Nói với chúng tôi về bài toán của bạn.</h2>
+      <p class="lede reveal" style="--d:2" data-i18n="ct.d">
+        Mô tả ngắn về hệ thống, vật liệu hoặc quy trình bạn đang cố gắng cải thiện. Đội ngũ kỹ thuật sẽ phản hồi trong vòng hai ngày làm việc.
+      </p>
+
+      <div class="contact__meta reveal" style="--d:3">
+        <div>
+          <p class="meta__k" data-i18n="ct.loc.k">Trụ sở</p>
+          <p class="meta__v">Dayton, Ohio · USA</p>
+        </div>
+        <div>
+          <p class="meta__k" data-i18n="ct.web.k">Website</p>
+          <p class="meta__v"><a href="https://astertechs.com" target="_blank" rel="noopener">astertechs.com</a></p>
+        </div>
+        <div>
+          <p class="meta__k" data-i18n="ct.domain.k">Việt Nam</p>
+          <p class="meta__v">astertech.vn</p>
+        </div>
+      </div>
+    </div>
+
+    <form class="form reveal" id="form" style="--d:2" novalidate>
+      <div class="field-row">
+        <div class="field">
+          <label for="f-name" data-i18n="ct.name">Họ và tên</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required data-i18n-ph="ct.name.ph" placeholder="Nguyễn Minh Anh" />
+        </div>
+        <div class="field">
+          <label for="f-email" data-i18n="ct.email">Email công việc</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required data-i18n-ph="ct.email.ph" placeholder="ban@congty.com" />
+        </div>
+      </div>
+      <div class="field">
+        <label for="f-org" data-i18n="ct.org">Tổ chức</label>
+        <input id="f-org" name="org" type="text" autocomplete="organization" data-i18n-ph="ct.org.ph" placeholder="Tên công ty / viện nghiên cứu" />
+      </div>
+      <div class="field">
+        <label for="f-msg" data-i18n="ct.msg">Bài toán của bạn</label>
+        <textarea id="f-msg" name="message" rows="4" required data-i18n-ph="ct.msg.ph" placeholder="Chúng tôi đang tìm cách giảm khối lượng và nhiệt cho một linh kiện vi điện tử…"></textarea>
+      </div>
+      <button class="btn btn--primary btn--block btn--lg" type="submit" data-i18n="ct.send">Gửi yêu cầu</button>
+      <p class="form__note" data-i18n="ct.note">Thông tin của bạn chỉ được dùng để phản hồi yêu cầu này.</p>
+      <p class="form__err" id="formErr" role="alert" hidden data-i18n="ct.err">Vui lòng điền các trường bắt buộc và dùng email hợp lệ.</p>
+      <p class="form__ok" id="formOk" role="status" hidden data-i18n="ct.ok">Đã ghi nhận. Chúng tôi sẽ liên hệ với bạn sớm.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div class="footer__brand">
+      <a class="brand brand--footer" href="#top" aria-label="AsterTech">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><g stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 2.8v18.4M4 7.4l16 9.2M20 7.4 4 16.6"/></g></svg>
+        </span>
+        <span class="brand__word">AsterTech</span>
+      </a>
+      <p data-i18n="ft.tag">Hard-tech engineering cho những hệ thống không được phép thất bại.</p>
+    </div>
+
+    <nav class="footer__cols" aria-label="Footer">
+      <div>
+        <h4 data-i18n="ft.c1">Năng lực</h4>
+        <a href="#capabilities" data-i18n="ft.c1a">Defense</a>
+        <a href="#capabilities" data-i18n="ft.c1b">Hypersonics</a>
+        <a href="#capabilities" data-i18n="ft.c1c">Microelectronics</a>
+        <a href="#capabilities" data-i18n="ft.c1d">Critical materials</a>
+      </div>
+      <div>
+        <h4 data-i18n="ft.c2">Công ty</h4>
+        <a href="#divisions" data-i18n="ft.c2a">Bộ phận</a>
+        <a href="#lab" data-i18n="ft.c2b">Young AI Innovators Lab</a>
+        <a href="https://astertechs.com/about" target="_blank" rel="noopener" data-i18n="ft.c2c">Về AsterTech</a>
+        <a href="https://astertechs.com/jobs" target="_blank" rel="noopener" data-i18n="ft.c2d">Tuyển dụng</a>
+      </div>
+      <div>
+        <h4 data-i18n="ft.c3">Kết nối</h4>
+        <a href="#contact" data-i18n="ft.c3a">Liên hệ</a>
+        <a href="https://astertechs.com/news" target="_blank" rel="noopener" data-i18n="ft.c3b">Tin tức</a>
+        <a href="https://astertechs.com" target="_blank" rel="noopener" data-i18n="ft.c3c">astertechs.com</a>
+      </div>
+    </nav>
+  </div>
+
+  <div class="wrap footer__base">
+    <p>© 2026 AsterTech. <span data-i18n="ft.rights">Bảo lưu mọi quyền.</span></p>
+    <p class="footer__lang">
+      <button class="linkish" data-lang="vi" type="button">Tiếng Việt</button>
+      <span aria-hidden="true">·</span>
+      <button class="linkish" data-lang="en" type="button">English</button>
+      <span aria-hidden="true">·</span>
+      <a class="linkish" href="../../designs.html">Design samples</a>
+    </p>
+  </div>
+</footer>
+
+<!-- ============ CAPABILITY DIALOG ============ -->
+<dialog class="modal" id="capDialog" aria-labelledby="capTitle">
+  <div class="modal__panel">
+    <button class="modal__close" id="capClose" type="button" data-i18n-aria="dlg.close" aria-label="Đóng">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <p class="modal__kicker" id="capKicker"></p>
+    <h2 class="modal__title" id="capTitle"></h2>
+    <p class="modal__lede" id="capLede"></p>
+    <p class="modal__sub" data-i18n="dlg.sub">Chúng tôi làm gì</p>
+    <ul class="modal__list" id="capList"></ul>
+    <div class="modal__cta">
+      <a class="btn btn--primary" id="capCta" href="#contact" data-i18n="dlg.cta">Đặt lịch trao đổi</a>
+      <a class="modal__link" href="https://astertechs.com/our-services" target="_blank" rel="noopener">
+        <span data-i18n="dlg.ext">Xem trên astertechs.com</span>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+</dialog>
+
+<script src="main.js"></script>
+</body>
+</html>
