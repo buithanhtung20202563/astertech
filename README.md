@@ -152,19 +152,6 @@ Sau khi thêm, Netlify tự kiểm tra DNS và cấp HTTPS (Let's Encrypt) trong
 - Có thể đổi `?lang=en` thành đường dẫn `/en` riêng nếu sau này cần tách ngôn ngữ cho SEO.
 - Nếu muốn dùng `astertech.vn` trên GitHub Pages thay vì Netlify: Settings → Pages → Custom domain → nhập `astertech.vn` (GitHub sẽ tự tạo file `CNAME`); khi đó bỏ custom domain bên Netlify để tránh xung đột.
 
-## GitHub
-
-Repo công khai: **https://github.com/buithanhtung20202563/astertech** — nhánh `main`, remote `origin git@github.com:buithanhtung20202563/astertech.git`.
-
-```bash
-git add -A
-git commit -m "Mô tả thay đổi"
-git push origin main
-```
-
-- Repo đã có **About** (description, homepage, topics) và release `v1.0.0` kèm file zip deploy.
-- Social preview: vào **Settings → Social preview** và tải lên [`designs/social-preview.png`](designs/social-preview.png) (1280×640) — GitHub không cho đặt ảnh này qua API/git.
-
 ## Credit
 
 - Icons by [Icons8](https://icons8.com) — bộ [AI Agent](https://icons8.com/icons/set/ai-agent) và các icon liên quan, dùng theo giấy phép free có ghi nguồn.
