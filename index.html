@@ -20,7 +20,7 @@
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preload" href="fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -181,6 +181,7 @@
       <div class="index-head__side reveal">
         <p class="eyebrow"><span class="eyebrow__no">01</span><svg class="icon"><use href="#i-layers"></use></svg><span data-i18n="t001">Nền tảng</span></p>
         <p class="index-head__note">ANSBOX / ANSMIND /<br>ANSTS / ANSCMS</p>
+        <div class="meta3d" aria-hidden="true"><span class="meta3d__cube"><span class="meta3d__f meta3d__f--front"><svg class="icon"><use href="#i-box"></use></svg></span><span class="meta3d__f meta3d__f--back"><svg class="icon"><use href="#i-brain"></use></svg></span><span class="meta3d__f meta3d__f--right"><svg class="icon"><use href="#i-grid"></use></svg></span><span class="meta3d__f meta3d__f--left"></span><span class="meta3d__f meta3d__f--top"><svg class="icon"><use href="#i-layers"></use></svg></span><span class="meta3d__f meta3d__f--bottom"></span></span></div>
       </div>
       <div class="index-head__main">
         <h2 class="h2 reveal" style="--d:1" data-i18n="t023">Một hệ sinh thái, từ huấn luyện đến vận hành.</h2>
@@ -270,6 +271,7 @@
       <div class="index-head__side reveal">
         <p class="eyebrow"><span class="eyebrow__no">02</span><svg class="icon"><use href="#i-sliders"></use></svg><span data-i18n="lc_eb">Vòng đời nền tảng</span></p>
         <p class="index-head__note">Train / Build /<br>Deploy / Operate</p>
+        <div class="meta3d" aria-hidden="true"><span class="meta3d__cube"><span class="meta3d__f meta3d__f--front"><svg class="icon"><use href="#i-sliders"></use></svg></span><span class="meta3d__f meta3d__f--back"><svg class="icon"><use href="#i-grid"></use></svg></span><span class="meta3d__f meta3d__f--right"><svg class="icon"><use href="#i-box"></use></svg></span><span class="meta3d__f meta3d__f--left"></span><span class="meta3d__f meta3d__f--top"><svg class="icon"><use href="#i-apps"></use></svg></span><span class="meta3d__f meta3d__f--bottom"></span></span></div>
       </div>
       <div class="index-head__main">
         <h2 class="h2 reveal" style="--d:1" data-i18n="lc_h2">Bốn bước đưa một dự án AI từ ý tưởng đến vận hành.</h2>
@@ -293,7 +295,7 @@
             <li data-i18n="lc_1r3">Kiểm thử trên ảnh mới trước khi đưa vào sử dụng</li>
           </ul>
         </div>
-        <div class="stage__out"><span data-i18n="lc_1o"><b>Kết quả:</b> mô hình AI riêng cho từng bài toán</span></div>
+        <div class="stage__out"><span class="stage__res"><svg class="icon stage__res-ic" aria-hidden="true"><use href="#i-target"></use></svg><span data-i18n="lc_1o"><b>Kết quả:</b> mô hình AI riêng cho từng bài toán</span></span></div>
       </li>
       <li class="stage s2 reveal" style="--d:1">
         <span class="stage__arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h9M8.5 4 12.5 8l-4 4"></path></svg></span>
@@ -310,7 +312,7 @@
             <li data-i18n="lc_2r3">Trợ lý LLM trả lời từ tài liệu nội bộ (RAG)</li>
           </ul>
         </div>
-        <div class="stage__out"><span data-i18n="lc_2o"><b>Kết quả:</b> tác vụ AI và ứng dụng sẵn sàng chạy</span></div>
+        <div class="stage__out"><span class="stage__res"><svg class="icon stage__res-ic" aria-hidden="true"><use href="#i-apps"></use></svg><span data-i18n="lc_2o"><b>Kết quả:</b> tác vụ AI và ứng dụng sẵn sàng chạy</span></span></div>
       </li>
       <li class="stage s3 reveal" style="--d:2">
         <span class="stage__arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h9M8.5 4 12.5 8l-4 4"></path></svg></span>
@@ -327,7 +329,7 @@
             <li data-i18n="lc_3r3">I/O điều khiển còi, rơ‑le, khoá cửa, báo cháy</li>
           </ul>
         </div>
-        <div class="stage__out"><span data-i18n="lc_3o"><b>Kết quả:</b> hệ thống AI chạy 24/7 tại từng địa điểm</span></div>
+        <div class="stage__out"><span class="stage__res"><svg class="icon stage__res-ic" aria-hidden="true"><use href="#i-bolt"></use></svg><span data-i18n="lc_3o"><b>Kết quả:</b> hệ thống AI chạy 24/7 tại từng địa điểm</span></span></div>
       </li>
       <li class="stage s4 reveal" style="--d:3">
         <div class="stage__top"><span class="stage__ic" aria-hidden="true"><svg class="icon"><use href="#i-apps"></use></svg></span><span class="stage__no">04</span></div>
@@ -343,7 +345,7 @@
             <li data-i18n="lc_4r3">Ứng dụng trên máy tính, điện thoại và máy tính bảng</li>
           </ul>
         </div>
-        <div class="stage__out"><span data-i18n="lc_4o"><b>Kết quả:</b> toàn bộ hệ thống trên một màn hình</span></div>
+        <div class="stage__out"><span class="stage__res"><svg class="icon stage__res-ic" aria-hidden="true"><use href="#i-grid"></use></svg><span data-i18n="lc_4o"><b>Kết quả:</b> toàn bộ hệ thống trên một màn hình</span></span></div>
       </li>
     </ol>
 
@@ -758,6 +760,6 @@
 </dialog>
 
 <script src="i18n.js"></script>
-<script src="main.js"></script>
+<script src="main.js?v=3"></script>
 </body>
 </html>

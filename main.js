@@ -71,7 +71,7 @@ const en = () => lang === 'en';
 const LP = p => en() ? {...p, ...productsEN[p.id]} : p;
 
 const renderLedger = again => { $('#ledger').innerHTML = products.map((q,i) => { const p = LP(q); return `
-  <article class="card reveal${again ? ' is-in' : ''}" style="--d:${i}">
+  <article class="card${again ? '' : ' reveal'}" style="--d:${i}">
     <button class="card__hit" type="button" data-p="${p.id}" aria-haspopup="dialog" aria-label="${en() ? 'Learn more' : 'Tìm hiểu thêm'}: ${esc(p.t)}"></button>
     <span class="card__no" aria-hidden="true">${String(i+1).padStart(2,'0')}</span>
     <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="#${p.icon}"/></svg></span>
@@ -100,7 +100,7 @@ const sectors = [
    tasks:['Điểm danh khuôn mặt','Trợ lý học tập AI','Đếm lượt người','Bản đồ nhiệt','Thời gian dừng','Đón khách VIP','Bệnh nhân té ngã','Kiểm soát ra vào']}
 ];
 const renderSectors = again => { $('#sectors').innerHTML = sectors.map((q,i) => { const s = en() ? {...q, ...sectorsEN[i]} : q; return `
-  <article class="sector reveal${again ? ' is-in' : ''}" style="--d:${i}">
+  <article class="sector${again ? '' : ' reveal'}" style="--d:${i}">
     <div class="sector__head"><span class="sector__icon" aria-hidden="true"><svg class="icon"><use href="#${s.icon}"/></svg></span>
       <div><p class="sector__k">${esc(s.k)}</p><h3>${esc(s.t)}</h3></div></div>
     <p class="sector__inds">${esc(s.inds)}</p>
@@ -130,10 +130,17 @@ const nav = $('#nav');
 const onScroll = () => nav.classList.toggle('is-scrolled', scrollY > 12);
 addEventListener('scroll', onScroll, {passive:true}); onScroll();
 const links = [...document.querySelectorAll('.nav__links a')];
-const spy = new IntersectionObserver(es => es.forEach(en => {
+const spy = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(en => {
   if (en.isIntersecting) links.forEach(a => a.classList.toggle('is-active', a.getAttribute('href') === '#' + en.target.id));
-}), {rootMargin:'-45% 0px -50% 0px'});
-links.forEach(a => { const s = document.querySelector(a.getAttribute('href')); if (s) spy.observe(s); });
+}), {rootMargin:'-45% 0px -50% 0px'}) : null;
+/* Only in-page hash links target an element. Pretty URLs (e.g. /partner-program)
+   are not valid CSS selectors, so ignore them here instead of throwing. */
+links.forEach(a => {
+  const href = a.getAttribute('href') || '';
+  if (!href.startsWith('#') || href.length < 2) return;
+  const s = document.getElementById(href.slice(1));
+  if (s && spy) spy.observe(s);
+});
 
 /* ---- Mobile sheet ---- */
 const burger = $('#burger'), sheet = $('#sheet');
@@ -143,8 +150,97 @@ sheet.addEventListener('click', e => { if (e.target === sheet || e.target.closes
 addEventListener('keydown', e => { if (e.key === 'Escape') setSheet(false); });
 
 /* ---- Reveal on scroll ---- */
-const rv = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('is-in'); rv.unobserve(en.target); } }), {threshold:.12, rootMargin:'0px 0px -6% 0px'});
-document.querySelectorAll('.reveal').forEach(el => rv.observe(el));
+const revealEls = [...document.querySelectorAll('.reveal')];
+let rv = null;
+const markRevealed = el => {
+  if (!el.classList.contains('is-in')) el.classList.add('is-in');
+  if (rv) rv.unobserve(el);
+  /* Drop the reveal class once the entrance finishes so hover/3D transitions
+     are no longer slowed down by the stagger delay. */
+  setTimeout(() => el.classList.remove('reveal'), 1300);
+};
+if ('IntersectionObserver' in window) {
+  rv = new IntersectionObserver(es => es.forEach(en => {
+    if (en.isIntersecting) markRevealed(en.target);
+  }), {threshold:.08, rootMargin:'0px 0px -4% 0px'});
+  revealEls.forEach(el => rv.observe(el));
+} else {
+  revealEls.forEach(el => el.classList.remove('reveal'));
+}
+/* Safety net: reveal anything already in the viewport (hash jump, restored scroll, missed entries) */
+let revealTick = 0;
+const revealAudit = () => {
+  revealTick = 0;
+  const vh = innerHeight || document.documentElement.clientHeight || 800;
+  revealEls.forEach(el => {
+    if (el.classList.contains('is-in')) return;
+    const r = el.getBoundingClientRect();
+    if (r.top < vh * .96 && r.bottom > 0) markRevealed(el);
+  });
+};
+const queueRevealAudit = () => { if (!revealTick) revealTick = requestAnimationFrame(revealAudit); };
+addEventListener('scroll', queueRevealAudit, {passive:true});
+addEventListener('resize', queueRevealAudit, {passive:true});
+addEventListener('load', () => { revealAudit(); setTimeout(revealAudit, 350); });
+if (location.hash) setTimeout(revealAudit, 120);
+
+/* ---- Anchor links arriving from another page (e.g. /#lifecycle) ---- */
+const settleHash = () => {
+  if (!location.hash || location.hash.length < 2) return;
+  const el = document.getElementById(location.hash.slice(1));
+  if (!el) return;
+  const navH = nav ? nav.getBoundingClientRect().height : 68;
+  const top = Math.max(0, el.getBoundingClientRect().top + scrollY - navH - 24);
+  if (Math.abs(scrollY - top) > 6) {
+    const root = document.documentElement;
+    const prev = root.style.scrollBehavior;
+    root.style.scrollBehavior = 'auto';
+    scrollTo(0, top);
+    root.style.scrollBehavior = prev;
+  }
+  revealAudit();
+};
+if (location.hash) {
+  addEventListener('load', settleHash, {once:true});
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(settleHash).catch(() => {});
+  setTimeout(settleHash, 260);
+}
+addEventListener('hashchange', () => setTimeout(revealAudit, 350));
+
+/* ---- 3D pointer tilt for platform cards + lifecycle stages ---- */
+const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+if (finePointer.matches && !reduceMotion.matches) {
+  const bindTilt = (groupSel, itemSel, max) => {
+    const group = document.querySelector(groupSel);
+    if (!group) return;
+    let prev = null;
+    const reset = el => {
+      if (!el) return;
+      el.classList.remove('is-tilting');
+      ['--rx','--ry','--mx','--my'].forEach(v => el.style.removeProperty(v));
+    };
+    group.addEventListener('pointermove', e => {
+      if (e.pointerType === 'touch') return;
+      const el = e.target.closest(itemSel);
+      if (prev && prev !== el) reset(prev);
+      prev = el;
+      if (!el) return;
+      const r = el.getBoundingClientRect();
+      const px = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)) - .5;
+      const py = Math.min(1, Math.max(0, (e.clientY - r.top) / r.height)) - .5;
+      el.classList.add('is-tilting');
+      el.style.setProperty('--ry', (px * max * 2).toFixed(2) + 'deg');
+      el.style.setProperty('--rx', (-py * max * 2).toFixed(2) + 'deg');
+      el.style.setProperty('--mx', ((px + .5) * 100).toFixed(1) + '%');
+      el.style.setProperty('--my', ((py + .5) * 100).toFixed(1) + '%');
+    });
+    group.addEventListener('pointerleave', () => { reset(prev); prev = null; });
+    group.addEventListener('pointercancel', () => { reset(prev); prev = null; });
+  };
+  bindTilt('#ledger', '.card', 2.2);
+  bindTilt('#lifecycle .lc', '.stage', 5);
+}
 
 /* ---- Carousel (native scroll-snap) ---- */
 const vp = $('#viewport'), slides = [...vp.querySelectorAll('.slide')], dots = $('#dots');
