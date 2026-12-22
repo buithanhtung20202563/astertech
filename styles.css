@@ -388,6 +388,8 @@ html.is-switching [data-i18n]{opacity:.25}
 .lab .h2{margin-top:16px;color:#fff;max-width:600px}
 .lab .lede{margin:18px 0 0;max-width:540px;color:rgba(255,247,240,.92)}
 .lab .eyebrow__no{background:var(--ink);color:var(--paper)}
+.lab .btn--outline{color:#fff7f0;border-color:#fff7f0}
+.lab .btn--outline:hover{background:#fff7f0;color:var(--accent-deep)}
 .ptypes{display:grid;gap:10px;margin:26px 0 30px;max-width:560px}
 .ptype{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;padding:13px 16px;border:1px solid rgba(255,247,240,.4);border-radius:12px;background:rgba(23,22,20,.12)}
 .ptype b{grid-row:span 2;font-family:var(--font-serif);font-style:italic;font-weight:560;font-size:1.6rem;line-height:1}
