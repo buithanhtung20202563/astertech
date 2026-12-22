@@ -308,7 +308,13 @@ const PP_EN = {
 "pp306": "Starting on the day both parties agree to work together: 3 consecutive phases over 90 days, carried out jointly.",
 "pp307": "Ready to become an AsterTech partner?",
 "pp308": "Get in touch to receive the partner programme documents, the price list and a call with the AsterTech team.",
-"pp309": "Explore the platform"
+"pp309": "Explore the platform",
+"pp310": "Traffic monitoring",
+"pp311": "Parking violations",
+"pp312": "Uniform compliance",
+"pp313": "ANSMIND AI tutor",
+"pp314": "Real applications from the ANSCENTER ecosystem",
+"pp315": "Real footage from vision-AI deployments and the ANSMIND, ANSTS and ANSCMS platforms."
 };
 const PP_META = {
   "vi": {

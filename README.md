@@ -5,7 +5,8 @@ Website tĩnh giới thiệu **AsterTech**, nhà phân phối toàn bộ hệ si
 - Ngôn ngữ: Tiếng Việt / English — nút chuyển **VI / EN** trên thanh điều hướng (lưu lựa chọn trong `localStorage`).
 - Công nghệ: HTML, CSS, JavaScript thuần. Không framework, không build step, không CDN ngoài.
 - Font: Fraunces + Inter — **self-hosted** trong `fonts/` (woff2, đủ bộ ký tự tiếng Việt / Latin).
-- Hình ảnh / đồ hoạ: SVG + CSS nội tuyến, không phụ thuộc ảnh ngoài.
+- Hình ảnh: SVG + CSS nội tuyến cho trang chính; trang Đối tác dùng ảnh webp thật của hệ sinh thái ANSCENTER tự host trong `assets/partner/` (không hotlink, không CDN ngoài).
+- Giao diện: ngôn ngữ thiết kế "Field Notes" (nền kem, chữ mực, nhấn cam đất, Fraunces + Inter, viền đậm + bóng lệch) trong `styles.css`, dùng chung cho cả trang chính và trang Đối tác.
 
 ## Cấu trúc
 
@@ -20,6 +21,7 @@ Website tĩnh giới thiệu **AsterTech**, nhà phân phối toàn bộ hệ si
 ├── i18n.js               # Từ điển EN (I18N_EN, PH_EN) cho các khoá data-i18n
 ├── main.js               # Render platform/sectors, modal, nav, carousel, form, chuyển ngôn ngữ
 ├── fonts/                # Fraunces (normal/italic) + Inter — woff2, self-hosted
+├── assets/partner/       # Ảnh webp thật (ANSMIND, ANSTS, ANSCMS, ANSBOX, ANSMIND/ANSCAMPUS) cho trang Đối tác
 ├── favicon.svg     # Biểu tượng trang
 ├── robots.txt
 ├── sitemap.xml
