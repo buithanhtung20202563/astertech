@@ -1,0 +1,253 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="AsterTech partner ecosystem network: ANSMIND hub connected to ANSTS, ANSCMS, partners and edge devices">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fdfc"/>
+      <stop offset=".48" stop-color="#eef8f6"/>
+      <stop offset="1" stop-color="#fdf6ec"/>
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#14b8a6" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAmber" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#e8871e" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#e8871e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#2f6fed" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#2f6fed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hubHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#5eead4" stop-opacity=".55"/>
+      <stop offset=".62" stop-color="#14b8a6" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hubGrad" x1=".12" y1=".05" x2=".88" y2=".95">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset=".45" stop-color="#14b8a6"/>
+      <stop offset="1" stop-color="#0b6b62"/>
+    </linearGradient>
+    <linearGradient id="icTeal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#0d9488"/>
+    </linearGradient>
+    <linearGradient id="icAmber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbbf6b"/>
+      <stop offset="1" stop-color="#e8871e"/>
+    </linearGradient>
+    <linearGradient id="icBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6ea8ff"/>
+      <stop offset="1" stop-color="#2f6fed"/>
+    </linearGradient>
+    <linearGradient id="icViolet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#7c5cff"/>
+    </linearGradient>
+    <linearGradient id="lineTealAmber" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#0d9488" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#e8871e" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="lineTealBlue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d9488" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#2f6fed" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="lineTealViolet" x1=".5" y1="0" x2=".5" y2="1">
+      <stop offset="0" stop-color="#0d9488" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#7c5cff" stop-opacity=".45"/>
+    </linearGradient>
+    <linearGradient id="lineTeal" x1=".5" y1="0" x2=".5" y2="1">
+      <stop offset="0" stop-color="#0d9488" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#14b8a6" stop-opacity=".35"/>
+    </linearGradient>
+
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#0d9488" opacity=".13"/>
+    </pattern>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#0d9488" stroke-width="1" opacity=".07"/>
+    </pattern>
+
+    <filter id="cardShadow" x="-30%" y="-40%" width="160%" height="190%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0a4f49" flood-opacity=".16"/>
+    </filter>
+    <filter id="tileShadow" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0a4f49" flood-opacity=".18"/>
+    </filter>
+    <filter id="hubShadow" x="-40%" y="-40%" width="180%" height="200%">
+      <feDropShadow dx="0" dy="24" stdDeviation="26" flood-color="#07564f" flood-opacity=".32"/>
+    </filter>
+    <filter id="blur30" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+
+    <g id="spark">
+      <path d="M0 -12 L3 -3 L12 0 L3 3 L0 12 L-3 3 L-12 0 L-3 -3 Z" fill="#fff"/>
+    </g>
+  </defs>
+
+  <!-- backdrop -->
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#grid)"/>
+  <rect width="1200" height="800" fill="url(#dots)"/>
+  <circle cx="1000" cy="90" r="330" fill="url(#glowTeal)"/>
+  <circle cx="130" cy="720" r="320" fill="url(#glowAmber)"/>
+  <circle cx="1120" cy="690" r="240" fill="url(#glowBlue)"/>
+
+  <!-- orbit rings -->
+  <g fill="none" stroke="#0d9488">
+    <ellipse cx="600" cy="410" rx="492" ry="322" stroke-width="1.4" opacity=".13"/>
+    <ellipse cx="600" cy="410" rx="372" ry="242" stroke-width="1.6" stroke-dasharray="3 10" stroke-linecap="round" opacity=".22"/>
+    <ellipse cx="600" cy="410" rx="256" ry="164" stroke-width="1.4" opacity=".14"/>
+    <circle cx="600" cy="410" r="356" stroke-width="1" opacity=".08"/>
+  </g>
+  <!-- ring markers -->
+  <g fill="#ffffff" stroke="#14b8a6" stroke-width="2">
+    <circle cx="168" cy="516" r="6"/>
+    <circle cx="1022" cy="480" r="6"/>
+    <circle cx="724" cy="139" r="5"/>
+    <circle cx="384" cy="660" r="5"/>
+  </g>
+  <circle cx="1022" cy="480" r="13" fill="none" stroke="#14b8a6" stroke-width="1.4" opacity=".35"/>
+  <circle cx="168" cy="516" r="14" fill="none" stroke="#14b8a6" stroke-width="1.4" opacity=".3"/>
+
+  <!-- connection streams -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M527 344 C462 302 400 300 324 300" stroke="url(#lineTealAmber)" stroke-width="2.6"/>
+    <path d="M673 346 C738 308 808 312 876 312" stroke="url(#lineTealBlue)" stroke-width="2.6"/>
+    <path d="M548 449 C492 520 402 570 314 594" stroke="url(#lineTealViolet)" stroke-width="2.6"/>
+    <path d="M652 449 C712 520 798 570 886 594" stroke="url(#lineTeal)" stroke-width="2.6"/>
+    <path d="M560 472 C548 498 516 510 492 512" stroke="#0d9488" stroke-width="2" opacity=".28" stroke-dasharray="2 8"/>
+    <path d="M640 472 C660 498 700 506 728 500" stroke="#e8871e" stroke-width="2" opacity=".3" stroke-dasharray="2 8"/>
+  </g>
+  <!-- pulse nodes on streams -->
+  <g>
+    <circle cx="438" cy="307" r="5.5" fill="#ffffff" stroke="#0d9488" stroke-width="2.4"/>
+    <circle cx="776" cy="317" r="5.5" fill="#ffffff" stroke="#2f6fed" stroke-width="2.4"/>
+    <circle cx="436" cy="543" r="5.5" fill="#ffffff" stroke="#7c5cff" stroke-width="2.4"/>
+    <circle cx="760" cy="543" r="5.5" fill="#ffffff" stroke="#0d9488" stroke-width="2.4"/>
+  </g>
+
+  <!-- central hub -->
+  <g>
+    <ellipse cx="600" cy="548" rx="152" ry="28" fill="#0a4f49" opacity=".16" filter="url(#blur30)"/>
+    <circle cx="600" cy="380" r="210" fill="url(#hubHalo)"/>
+    <circle cx="600" cy="380" r="150" fill="none" stroke="#0d9488" stroke-width="1.6" stroke-dasharray="2 9" stroke-linecap="round" opacity=".45"/>
+    <circle cx="600" cy="380" r="128" fill="none" stroke="#0d9488" stroke-width="1.2" opacity=".18"/>
+    <circle cx="600" cy="380" r="100" fill="url(#hubGrad)" filter="url(#hubShadow)" stroke="#ffffff" stroke-opacity=".55" stroke-width="2"/>
+    <ellipse cx="568" cy="336" rx="56" ry="34" fill="#ffffff" opacity=".20" transform="rotate(-24 568 336)"/>
+    <ellipse cx="568" cy="336" rx="34" ry="18" fill="#ffffff" opacity=".22" transform="rotate(-24 568 336)"/>
+    <circle cx="600" cy="380" r="100" fill="none" stroke="#ffffff" stroke-opacity=".18" stroke-width="10"/>
+    <!-- AsterTech mark -->
+    <g fill="none" stroke="#ffffff" stroke-width="13" stroke-linecap="round">
+      <path d="M600 326V434"/>
+      <path d="M553 353 647 407"/>
+      <path d="M647 353 553 407"/>
+    </g>
+    <!-- hub label -->
+    <rect x="512" y="496" width="176" height="46" rx="23" fill="#ffffff" fill-opacity=".95" stroke="#cfe8e3" stroke-width="1.5" filter="url(#tileShadow)"/>
+    <text x="600" y="525" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16.5" font-weight="800" letter-spacing=".8" fill="#0b4b45">ANSMIND</text>
+  </g>
+
+  <!-- satellites -->
+  <!-- ANSTS -->
+  <g filter="url(#cardShadow)">
+    <rect x="92" y="256" width="232" height="88" rx="22" fill="#ffffff" fill-opacity=".88" stroke="#d6ebe7" stroke-width="1.5"/>
+    <rect x="110" y="276" width="48" height="48" rx="15" fill="url(#icAmber)"/>
+    <g transform="translate(134 300)" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-7 -10h14M-3 -10v8l-8 10a2.2 2.2 0 0 0 1.7 3.6h14.6a2.2 2.2 0 0 0 1.7 -3.6l-8 -10v-8"/>
+      <path d="M-5 5h10"/>
+    </g>
+    <text x="172" y="300" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#172726">ANSTS</text>
+    <text x="172" y="319" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.1" fill="#6b807d">ON-PREM TRAINING</text>
+  </g>
+
+  <!-- ANSCMS -->
+  <g filter="url(#cardShadow)">
+    <rect x="876" y="268" width="232" height="88" rx="22" fill="#ffffff" fill-opacity=".88" stroke="#d6e4f4" stroke-width="1.5"/>
+    <rect x="894" y="288" width="48" height="48" rx="15" fill="url(#icBlue)"/>
+    <g transform="translate(918 312)" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="-10" y="-8" width="20" height="13" rx="2.5"/>
+      <path d="M-4 9h8M0 5v4"/>
+      <path d="M-6 -2l3 2 3 -4 4 2"/>
+    </g>
+    <text x="956" y="312" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#172726">ANSCMS</text>
+    <text x="956" y="331" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.1" fill="#6b807d">CENTRAL MANAGEMENT</text>
+  </g>
+
+  <!-- PARTNERS -->
+  <g filter="url(#cardShadow)">
+    <rect x="196" y="594" width="236" height="88" rx="22" fill="#ffffff" fill-opacity=".88" stroke="#ded9f7" stroke-width="1.5"/>
+    <rect x="214" y="614" width="48" height="48" rx="15" fill="url(#icViolet)"/>
+    <g transform="translate(238 638)" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="-4" cy="-4" r="3.4"/>
+      <path d="M-11 8a7 6.4 0 0 1 14 0"/>
+      <circle cx="6" cy="-2" r="2.6"/>
+      <path d="M4 8a5.6 5 0 0 1 8 -2.2"/>
+    </g>
+    <text x="276" y="638" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#172726">PARTNERS</text>
+    <text x="276" y="657" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.1" fill="#6b807d">CHANNEL &amp; ALLIANCES</text>
+  </g>
+
+  <!-- EDGE -->
+  <g filter="url(#cardShadow)">
+    <rect x="768" y="594" width="236" height="88" rx="22" fill="#ffffff" fill-opacity=".88" stroke="#cfe9e4" stroke-width="1.5"/>
+    <rect x="786" y="614" width="48" height="48" rx="15" fill="url(#icTeal)"/>
+    <g transform="translate(810 638)" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="-11" y="-6" width="14" height="12" rx="3"/>
+      <path d="M3 -1 10 -5v10L3 1"/>
+      <circle cx="-4" cy="0" r="1.2" fill="#ffffff" stroke="none"/>
+    </g>
+    <text x="848" y="638" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#172726">EDGE</text>
+    <text x="848" y="657" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.1" fill="#6b807d">CAMERAS &amp; SENSORS</text>
+  </g>
+
+  <!-- floating glass tiles -->
+  <g transform="translate(300 130) rotate(-7)" filter="url(#tileShadow)">
+    <rect x="-31" y="-31" width="62" height="62" rx="19" fill="#ffffff" fill-opacity=".82" stroke="#ffffff" stroke-width="1.5"/>
+    <rect x="-19" y="-19" width="38" height="38" rx="12" fill="url(#icAmber)"/>
+    <path d="M2 -13 -7 2h6l-2 11L7 -2H1L2 -13Z" fill="#ffffff"/>
+  </g>
+  <g transform="translate(886 120) rotate(6)" filter="url(#tileShadow)">
+    <rect x="-34" y="-34" width="68" height="68" rx="21" fill="#ffffff" fill-opacity=".82" stroke="#ffffff" stroke-width="1.5"/>
+    <rect x="-21" y="-21" width="42" height="42" rx="13" fill="url(#icTeal)"/>
+    <g transform="translate(0 0)" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 -14 12 -9v7c0 6-4.6 11-12 13C-7.4 9-12 4-12 -2v-7L0 -14Z"/>
+      <path d="m-4 0 3 3 5 -6"/>
+    </g>
+  </g>
+  <g transform="translate(1082 470) rotate(8)" filter="url(#tileShadow)">
+    <rect x="-27" y="-27" width="54" height="54" rx="17" fill="#ffffff" fill-opacity=".8" stroke="#ffffff" stroke-width="1.5"/>
+    <rect x="-17" y="-17" width="34" height="34" rx="11" fill="url(#icBlue)"/>
+    <g fill="#ffffff">
+      <rect x="-10" y="-10" width="7" height="7" rx="2"/>
+      <rect x="3" y="-10" width="7" height="7" rx="2"/>
+      <rect x="-10" y="3" width="7" height="7" rx="2"/>
+      <rect x="3" y="3" width="7" height="7" rx="2" opacity=".55"/>
+    </g>
+  </g>
+  <g transform="translate(466 92) rotate(-4)" filter="url(#tileShadow)">
+    <rect x="-25" y="-25" width="50" height="50" rx="16" fill="#ffffff" fill-opacity=".8" stroke="#ffffff" stroke-width="1.5"/>
+    <rect x="-16" y="-16" width="32" height="32" rx="11" fill="url(#icViolet)"/>
+    <path d="M0 -11 2.8 -2.8 11 0 2.8 2.8 0 11 -2.8 2.8 -11 0 -2.8 -2.8Z" fill="#ffffff"/>
+  </g>
+  <g transform="translate(628 714) rotate(4)" filter="url(#tileShadow)">
+    <rect x="-24" y="-24" width="48" height="48" rx="15" fill="#ffffff" fill-opacity=".8" stroke="#ffffff" stroke-width="1.5"/>
+    <rect x="-15" y="-15" width="30" height="30" rx="10" fill="url(#icTeal)"/>
+    <g fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round">
+      <path d="M-8 2h4l2 6 4 -16 2 10h4"/>
+    </g>
+  </g>
+
+  <!-- sparkles -->
+  <use href="#spark" transform="translate(454 236) scale(.72)" opacity=".9"/>
+  <use href="#spark" transform="translate(760 214) scale(.55)" opacity=".7"/>
+  <use href="#spark" transform="translate(716 466) scale(.46)" opacity=".65"/>
+  <use href="#spark" transform="translate(1070 398) scale(.52)" opacity=".7"/>
+  <use href="#spark" transform="translate(128 428) scale(.46)" opacity=".6"/>
+
+  <!-- foreground bokeh -->
+  <circle cx="382" cy="188" r="5" fill="#e8871e" opacity=".35"/>
+  <circle cx="1062" cy="240" r="4" fill="#14b8a6" opacity=".45"/>
+  <circle cx="164" cy="614" r="4" fill="#14b8a6" opacity=".4"/>
+  <circle cx="700" cy="116" r="3.4" fill="#2f6fed" opacity=".35"/>
+</svg>

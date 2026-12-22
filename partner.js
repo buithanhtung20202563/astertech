@@ -22,8 +22,8 @@ const metaTags = {
 
 /* ---- Nav: scrolled state ---- */
 const nav = $('#nav');
-const onScroll = () => nav.classList.toggle('is-scrolled', scrollY > 12);
-addEventListener('scroll', onScroll, {passive:true}); onScroll();
+const onScrollNav = () => nav.classList.toggle('is-scrolled', scrollY > 12);
+addEventListener('scroll', onScrollNav, {passive:true}); onScrollNav();
 
 /* ---- Mobile sheet ---- */
 const burger = $('#burger'), sheet = $('#sheet');
@@ -41,16 +41,57 @@ addEventListener('keydown', e => { if (e.key === 'Escape') setSheet(false); });
 const rv = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('is-in'); rv.unobserve(en.target); } }), {threshold:.08, rootMargin:'0px 0px -4% 0px'});
 $$('.reveal').forEach(el => rv.observe(el));
 
-/* ---- Contents strip: highlight current section ---- */
-const tocLinks = $$('.doc-toc a');
-const tocMap = new Map(tocLinks.map(a => [a.getAttribute('href').slice(1), a]));
-const tocSpy = new IntersectionObserver(es => es.forEach(en => {
-  if (en.isIntersecting) {
-    const active = tocMap.get(en.target.id);
-    if (active) tocLinks.forEach(a => a.classList.toggle('is-active', a === active));
+/* ---- Reading progress ---- */
+const bar = $('#ppProgress');
+const onProgress = () => {
+  if (!bar) return;
+  const doc = document.documentElement;
+  const max = doc.scrollHeight - innerHeight;
+  const pct = max > 0 ? Math.min(1, Math.max(0, scrollY / max)) : 0;
+  bar.style.width = (pct * 100).toFixed(2) + '%';
+  bar.parentElement.setAttribute('aria-valuenow', String(Math.round(pct * 100)));
+};
+addEventListener('scroll', onProgress, {passive:true});
+addEventListener('resize', onProgress, {passive:true});
+onProgress();
+
+/* ---- Contents strip: highlight current section + keep chip in view ---- */
+const tocLinks = $$('.pp-toc a');
+const tocWrap = $('.pp-toc__inner');
+const tocTargets = tocLinks
+  .map(a => ({a, id: (a.getAttribute('href') || '').slice(1)}))
+  .filter(t => t.id && document.getElementById(t.id));
+let activeLink = null;
+
+const keepChipVisible = a => {
+  if (!tocWrap || tocWrap.scrollWidth <= tocWrap.clientWidth + 14) return;
+  const wr = tocWrap.getBoundingClientRect(), ar = a.getBoundingClientRect();
+  if (ar.left < wr.left + 8) tocWrap.scrollTo({left: tocWrap.scrollLeft + (ar.left - wr.left) - 16, behavior:'smooth'});
+  else if (ar.right > wr.right - 8) tocWrap.scrollTo({left: tocWrap.scrollLeft + (ar.right - wr.right) + 16, behavior:'smooth'});
+};
+
+const onSpy = () => {
+  if (!tocTargets.length) return;
+  const navH = nav ? nav.getBoundingClientRect().height : 64;
+  const trig = navH + (tocWrap ? tocWrap.getBoundingClientRect().height : 48) + Math.min(160, innerHeight * .22);
+  let current = tocTargets[0];
+  for (const t of tocTargets) {
+    const r = document.getElementById(t.id).getBoundingClientRect();
+    if (r.top <= trig) current = t;
   }
-}), {rootMargin:'-42% 0px -52% 0px'});
-tocMap.forEach((_, id) => { const s = document.getElementById(id); if (s) tocSpy.observe(s); });
+  if (current.a !== activeLink) {
+    activeLink = current.a;
+    tocLinks.forEach(a => {
+      const on = a === activeLink;
+      a.classList.toggle('is-active', on);
+      if (on) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
+    });
+    keepChipVisible(activeLink);
+  }
+};
+addEventListener('scroll', onSpy, {passive:true});
+addEventListener('resize', onSpy, {passive:true});
+onSpy();
 
 /* ---- Apply language ---- */
 const applyLang = l => {
@@ -63,7 +104,7 @@ const applyLang = l => {
     const v = dict[el.dataset.i18n] ?? PP_EN[el.dataset.i18n] ?? I18N_EN[el.dataset.i18n];
     if (v != null) el.innerHTML = v;
   });
-  viAria.forEach((vi, el) => el.setAttribute('aria-label', E ? el.dataset.ariaEn : vi));
+  viAria.forEach((vi, el) => el.setAttribute('aria-label', E && el.dataset.ariaEn ? el.dataset.ariaEn : vi));
   const m = (E ? PP_META.en : PP_META.vi);
   document.title = m.title;
   if (metaTags.desc) metaTags.desc.content = m.desc;
